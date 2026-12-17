@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy for Cubixora</title>
+  <meta name="description" content="Official Privacy Policy for Cubixora (com.cubixora.puzzlesolver), an Android 3x3 puzzle cube solver.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://nampv7508-jpg.github.io/cubixora/privacy-policy-en.html">
+  <link rel="alternate" hreflang="en" href="https://nampv7508-jpg.github.io/cubixora/privacy-policy-en.html">
+  <link rel="alternate" hreflang="vi" href="https://nampv7508-jpg.github.io/cubixora/privacy-policy-vi.html">
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-muted: #f1f5f9;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --accent: #1d4ed8;
+      --accent-hover: #1e40af;
+      --accent-soft: #eff6ff;
+      --code-bg: #f1f5f9;
+      --code-text: #0f172a;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      font-size: 16px;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .topbar {
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .topbar-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .brand-name {
+      font-size: 1.125rem;
+      font-weight: 700;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+
+    .brand-sub {
+      font-size: 0.875rem;
+      color: var(--text-muted);
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: var(--surface-muted);
+      padding: 4px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+
+    .lang-switch a,
+    .lang-switch span {
+      display: inline-block;
+      padding: 6px 12px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      border-radius: 7px;
+      text-decoration: none;
+      line-height: 1.2;
+    }
+
+    .lang-switch .active {
+      background-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .lang-switch a {
+      color: var(--text-muted);
+    }
+
+    .lang-switch a:hover,
+    .lang-switch a:focus-visible {
+      color: var(--accent);
+      background-color: var(--surface);
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 28px auto 48px;
+      padding: 0 20px;
+    }
+
+    .document {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 36px 40px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
+
+    h1 {
+      margin: 0 0 20px;
+      font-size: 1.875rem;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px 20px;
+      background-color: var(--surface-muted);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-bottom: 28px;
+      font-size: 0.9375rem;
+    }
+
+    .meta-item strong {
+      color: var(--text);
+    }
+
+    .meta-item {
+      color: var(--text-muted);
+    }
+
+    section {
+      margin-top: 28px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    section:first-of-type {
+      margin-top: 0;
+      padding-top: 0;
+      border-top: none;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.25rem;
+      line-height: 1.35;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+
+    h3 {
+      margin: 20px 0 8px;
+      font-size: 1.05rem;
+      line-height: 1.4;
+      color: var(--text);
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul, ol {
+      margin: 8px 0 14px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    ul ul {
+      margin-top: 6px;
+      margin-bottom: 6px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-size: 0.875em;
+      background-color: var(--code-bg);
+      color: var(--code-text);
+      padding: 2px 6px;
+      border-radius: 5px;
+      word-break: break-word;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      word-break: break-word;
+    }
+
+    a:hover,
+    a:focus-visible {
+      color: var(--accent-hover);
+    }
+
+    .contact-box {
+      margin-top: 14px;
+      padding: 14px 18px;
+      background-color: var(--accent-soft);
+      border: 1px solid #bfdbfe;
+      border-radius: 10px;
+    }
+
+    .contact-box ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    footer {
+      max-width: 860px;
+      margin: 0 auto 40px;
+      padding: 0 20px;
+      text-align: center;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        margin: 16px auto 32px;
+        padding: 0 12px;
+      }
+
+      .document {
+        padding: 22px 18px;
+        border-radius: 10px;
+      }
+
+      h1 {
+        font-size: 1.5rem;
+      }
+
+      h2 {
+        font-size: 1.15rem;
+      }
+
+      .topbar-inner {
+        padding: 12px 14px;
+      }
+    }
+
+    @media print {
+      .topbar {
+        position: static;
+        border-bottom: none;
+      }
+
+      .lang-switch {
+        display: none;
+      }
+
+      body {
+        background-color: #ffffff;
+      }
+
+      .document {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-name">Cubixora</span>
+        <span class="brand-sub">Privacy Policy</span>
+      </div>
+      <nav class="lang-switch" aria-label="Language selection">
+        <span class="active" aria-current="page">English</span>
+        <a href="privacy-policy-vi.html" hreflang="vi">Tiếng Việt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="document">
+      <h1>Privacy Policy for Cubixora</h1>
+
+      <div class="meta-grid" aria-label="Document information">
+        <div class="meta-item"><strong>Application Name:</strong> Cubixora</div>
+        <div class="meta-item"><strong>Android Package Name:</strong> <code>com.cubixora.puzzlesolver</code></div>
+        <div class="meta-item"><strong>Contact Email:</strong> <a href="mailto:nampv7508@gmail.com">nampv7508@gmail.com</a></div>
+        <div class="meta-item"><strong>Effective Date:</strong> December 17, 2026</div>
+        <div class="meta-item"><strong>Last Updated:</strong> December 17, 2026</div>
+      </div>
+
+      <section id="introduction">
+        <h2>1. Introduction</h2>
+        <p>This Privacy Policy describes how <strong>Cubixora</strong> ("we", "us", "our", or the "App") handles information when you use the Cubixora Android mobile application (<code>com.cubixora.puzzlesolver</code>).</p>
+        <p>Cubixora is a 3x3 puzzle cube solver featuring optional on-device camera color scanning, interactive 3D editing, and step-by-step solving guidance. By installing or using Cubixora, you acknowledge the data practices described in this Privacy Policy.</p>
+        <p>We do <strong>not</strong> claim that no data is processed or shared when you use Cubixora. While the Cubixora developer does not operate backend servers or require user accounts, the App integrates third-party Google SDKs (<strong>Google Mobile Ads SDK</strong> and <strong>Google User Messaging Platform SDK</strong>) that may collect, process, and share certain device, advertising, diagnostic, and consent-related data as detailed below.</p>
+      </section>
+
+      <section id="no-accounts">
+        <h2>2. No User Accounts and No Developer Backend</h2>
+        <p>Cubixora does <strong>not</strong> offer user registration, login, cloud profiles, or user accounts, and we do <strong>not</strong> require you to submit personal identifiers such as your name, postal address, or phone number to use the App. Cubixora does not operate developer-owned backend servers to receive or store your gameplay data.</p>
+        <p>The only personal information we may receive directly from you is information you voluntarily send to us if you contact us by email for support (<a href="mailto:nampv7508@gmail.com">nampv7508@gmail.com</a>).</p>
+      </section>
+
+      <section id="local-processing">
+        <h2>3. Information Processed Locally on Your Device</h2>
+
+        <h3>3.1 Camera Access and On-Device Color Scanning (CameraX)</h3>
+        <ul>
+          <li>Using the <strong>Camera Scanner</strong> is completely optional. If you choose to scan a cube with your camera, Cubixora requests the Android <code>CAMERA</code> permission at runtime.</li>
+          <li>Cubixora uses Android <strong>CameraX</strong> to display a live camera preview and read preview frames in memory on your device to identify the 9 sticker colors on each cube face.</li>
+          <li>Each preview frame bitmap read by Cubixora is analyzed locally in device memory and immediately recycled after color sampling.</li>
+          <li>Cubixora's application code does <strong>not</strong> save photos or videos to device storage and does <strong>not</strong> contain any functionality to upload, transmit, or share camera images to our servers or third parties.</li>
+          <li>If you deny or revoke <code>CAMERA</code> permission, all manual color input modes (3D, Face-by-Face, and Flat Net) remain fully available.</li>
+        </ul>
+
+        <h3>3.2 On-Device App Settings and Gameplay State (<code>SharedPreferences</code>)</h3>
+        <p>To provide app functionality locally on your device, Cubixora stores non-personal app preferences and gameplay state in Android private <code>SharedPreferences</code> files (<code>MODE_PRIVATE</code>):</p>
+        <ul>
+          <li><strong>Display Language (<code>rubik_prefs</code>):</strong> Your selected in-app language code (<code>lang_code</code>).</li>
+          <li><strong>Gameplay, Skin, and Ad Quota State (<code>rubik_monetization_prefs</code>):</strong>
+            <ul>
+              <li>Daily free Camera Scanner allowance and calendar date key used for daily resets.</li>
+              <li>Selected 3D cube visual skin, rewarded-ad unlock progress counter, and 24-hour skin trial expiration timestamps.</li>
+              <li>Local solve count and timestamps used solely to enforce Interstitial and Rewarded ad frequency caps and cooldown periods.</li>
+            </ul>
+          </li>
+        </ul>
+        <p><strong>Volatile Memory Only:</strong> Auto-Play unlock status granted after watching a Rewarded Ad is kept only in temporary device memory (RAM) for the single active solve session and is not written to persistent storage.</p>
+
+        <h3>3.3 Consent Preference Storage (Google UMP)</h3>
+        <p>When you make or update privacy consent choices through Google's consent dialogs, the <strong>Google User Messaging Platform (UMP) SDK</strong> stores your consent status and standardized consent strings locally on your device so your preferences are respected across app launches.</p>
+      </section>
+
+      <section id="no-backup">
+        <h2>4. No Cloud Backup or Device-to-Device Data Transfer</h2>
+        <p>Cubixora is configured in its Android application manifest and system backup rules to <strong>disable Android Auto Backup (cloud backup) and Device-to-Device (D2D) data transfer</strong>:</p>
+        <ul>
+          <li><code>android:allowBackup="false"</code> in <code>AndroidManifest.xml</code>.</li>
+          <li>Explicit exclusion of all app storage domains (<code>root</code>, <code>file</code>, <code>database</code>, <code>sharedpref</code>, and <code>external</code>) in <code>backup_rules.xml</code> (for Android 7.0–11 / API 24–30) and in both <code>&lt;cloud-backup&gt;</code> and <code>&lt;device-transfer&gt;</code> inside <code>data_extraction_rules.xml</code> (for Android 12+ / API 31+).</li>
+        </ul>
+        <p>As a result, Cubixora does <strong>not</strong> back up or migrate your language selection, 3D cube skin selection, rewarded-ad skin unlock progress, or active 24-hour skin trials to cloud storage or to another device. These local states apply only to your current device; if you uninstall the App, clear app data, or switch devices, your local preferences and skin progress start over.</p>
+      </section>
+
+      <section id="third-party-sdks">
+        <h2>5. Third-Party Advertising and Consent SDKs (Google AdMob &amp; Google UMP)</h2>
+        <p>Cubixora displays <strong>Banner</strong>, frequency-capped <strong>Interstitial</strong>, and optional <strong>Rewarded Ads</strong> using the <strong>Google Mobile Ads SDK (<code>com.google.android.gms:play-services-ads</code>)</strong>, together with the <strong>Google User Messaging Platform (UMP) SDK (<code>com.google.android.ump:user-messaging-platform</code>)</strong> for consent management.</p>
+
+        <h3>5.1 Data That May Be Collected or Shared by Google SDKs</h3>
+        <p>Subject to your consent choices, regional privacy laws, and device settings, the Google Mobile Ads SDK and Google UMP SDK may automatically collect, process, and share certain information with Google and its advertising partners to serve personalized or non-personalized ads, measure ad performance, manage consent compliance, and prevent fraud and abuse. This may include:</p>
+        <ul>
+          <li><strong>Device and Other Identifiers:</strong> Android <strong>Advertising ID (<code>AD_ID</code>)</strong>, App Set ID, and Android Privacy Sandbox / AdServices signals (<code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code>), where supported by the operating system.</li>
+          <li><strong>Approximate Location:</strong> Coarse or approximate geographic location inferred from your IP address (Cubixora does <strong>not</strong> request GPS or fine/coarse Android location permissions).</li>
+          <li><strong>App Activity and Interactions:</strong> Ad impressions, ad clicks, ad video completion events, and basic app launch/interaction events.</li>
+          <li><strong>App Info, Diagnostics, and Performance Data:</strong> SDK crash logs, ad-loading diagnostics, device model, operating system version, network status, and performance telemetry.</li>
+          <li><strong>Consent and Regulatory Signals:</strong> Consent status, region-based consent requirements, and standardized privacy strings (such as IAB TCF or US state privacy signals) processed by Google UMP.</li>
+        </ul>
+        <p>All network communications initiated by the Google Mobile Ads SDK and Google UMP SDK are encrypted in transit using HTTPS/TLS. Cubixora also sets <code>android.webkit.WebView.MetricsOptOut = true</code> to opt out of WebView metrics reporting where supported.</p>
+
+        <h3>5.2 Third-Party Privacy Documentation</h3>
+        <p>Google's processing of data collected through these SDKs is governed by Google's own policies:</p>
+        <ul>
+          <li><strong>Google Privacy Policy:</strong> <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+          <li><strong>How Google uses information from sites or apps that use Google services:</strong> <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a></li>
+          <li><strong>Google AdMob &amp; Google Ads Settings:</strong> <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">https://adssettings.google.com</a></li>
+        </ul>
+      </section>
+
+      <section id="consent-gdpr-us">
+        <h2>6. Consent Management, GDPR, and US State Privacy</h2>
+
+        <h3>6.1 Consent Before Advertising Initialization</h3>
+        <p>On app launch, Cubixora uses the <strong>Google User Messaging Platform (UMP) SDK</strong> to check whether consent or a privacy notice is required in your region before initializing the Google Mobile Ads SDK or requesting ads. Ad initialization and ad requests are gated behind UMP's <code>canRequestAds()</code> status.</p>
+
+        <h3>6.2 European Economic Area (EEA), United Kingdom (UK), and Switzerland (GDPR)</h3>
+        <p>If you are located in the <strong>EEA, the UK, or Switzerland</strong>, Cubixora uses Google UMP to present a GDPR-compliant consent message (as configured in Google AdMob Privacy &amp; Messaging) so you can choose whether to consent to personalized advertising, manage your vendor and purpose preferences, or decline consent before ads are requested.</p>
+        <p>Where applicable under the GDPR / UK GDPR / Swiss FADP, legal bases for data processing by Google and its advertising partners include your <strong>consent</strong> (for example, for personalized ads and device identifier access) and, where permitted by applicable law and partner disclosures, <strong>legitimate interests</strong> (for example, for fraud prevention and security). You have the right to withdraw or modify your consent at any time without affecting the lawfulness of processing prior to withdrawal.</p>
+
+        <h3>6.3 United States State Privacy Laws (CCPA/CPRA and Applicable US States)</h3>
+        <p>If you reside in a US state with applicable consumer privacy laws (such as California under the CCPA/CPRA, Virginia, Colorado, Connecticut, Utah, or other regulated US states configured through Google AdMob Privacy &amp; Messaging), Cubixora uses Google UMP to present applicable state privacy notices and opt-out choices regarding the "sale" or "sharing" of personal information for cross-context behavioral / targeted advertising by third-party ad partners.</p>
+        <p>You may exercise your right to opt out or update your US state privacy choices at any time through the in-app <strong>Privacy Options</strong> control (when available in your region) and through your Android device's Advertising ID settings. Cubixora does not discriminate against users who decline personalized ads or opt out of targeted advertising; all core puzzle-solving features remain usable.</p>
+      </section>
+
+      <section id="your-rights">
+        <h2>7. Your Privacy Rights and How to Manage Your Choices</h2>
+        <p>Depending on your jurisdiction, you may have rights to access, correct, delete, restrict, or object to the processing of your personal data, to withdraw consent, to opt out of targeted advertising / "sale" or "sharing" of data, and to lodge a complaint with your local data protection authority.</p>
+        <p>You can control your privacy settings directly at any time:</p>
+        <ol>
+          <li><strong>In-App Privacy Options (UMP):</strong> In regulated regions where privacy options are required (such as the EEA, UK, Switzerland, and applicable US states), open <strong>Settings</strong> inside Cubixora and tap <strong>Privacy Options</strong> to review, change, or withdraw your consent/opt-out choices at any time.</li>
+          <li><strong>Reset or Delete Android Advertising ID:</strong> Open <code>Android Settings → Google → Ads</code> (or <code>Settings → Privacy → Ads</code>, depending on your device) to reset your Advertising ID, opt out of ad personalization, or delete your Advertising ID.</li>
+          <li><strong>Revoke Camera Permission:</strong> Open <code>Android Settings → Apps → Cubixora → Permissions → Camera</code> and select <strong>Don't allow</strong>.</li>
+          <li><strong>Delete Local App Data:</strong> Open <code>Android Settings → Apps → Cubixora → Storage → Clear storage / Clear data</code>, or uninstall Cubixora from your device. This removes all local <code>SharedPreferences</code> and local UMP consent files stored on your device.</li>
+          <li><strong>Direct Support Inquiries:</strong> If you contacted us by email and want us to delete your email correspondence, contact us at <a href="mailto:nampv7508@gmail.com">nampv7508@gmail.com</a>.</li>
+        </ol>
+      </section>
+
+      <section id="retention">
+        <h2>8. Data Retention</h2>
+        <ul>
+          <li><strong>Camera preview frames:</strong> Processed transiently in device memory only and recycled immediately; never retained by Cubixora.</li>
+          <li><strong>Local app settings and gameplay state (<code>SharedPreferences</code>):</strong> Retained on your device only until you clear Cubixora's app data or uninstall the App.</li>
+          <li><strong>Auto-Play unlock status:</strong> Held only in temporary RAM during a single active solve session and discarded automatically when the session ends or the App closes.</li>
+          <li><strong>Google Mobile Ads &amp; UMP SDK data:</strong> Retained by Google and its advertising partners according to their respective retention schedules and privacy policies.</li>
+          <li><strong>Support emails:</strong> If you email us at <a href="mailto:nampv7508@gmail.com">nampv7508@gmail.com</a>, we retain your message only as long as reasonably necessary to resolve your request or comply with legal obligations, and we delete it upon verified request.</li>
+        </ul>
+      </section>
+
+      <section id="children">
+        <h2>9. Children's Privacy</h2>
+        <p>Cubixora is intended for general audiences (ages 13 and above, or above the applicable minimum age of digital consent in your country) and is <strong>not</strong> directed to children under 13 (or under the applicable age of digital consent under laws such as COPPA in the United States or GDPR in the EEA/UK). In its UMP configuration, Cubixora sets <code>setTagForUnderAgeOfConsent(false)</code>.</p>
+        <p>We do not knowingly collect personal information directly from children. If you are a parent or guardian and believe that a child has provided personal information to us (for example, via email), please contact us at <a href="mailto:nampv7508@gmail.com">nampv7508@gmail.com</a> so we can promptly delete it.</p>
+      </section>
+
+      <section id="international-transfers">
+        <h2>10. International Data Transfers</h2>
+        <p>Cubixora does not operate developer servers. However, Google and its advertising partners (via the Google Mobile Ads SDK and Google UMP SDK) may process and transfer data on servers located outside your country of residence, including in the United States and other jurisdictions whose data protection laws may differ from those in your country. Where required by law, Google relies on approved transfer mechanisms as described in Google's Privacy Policy.</p>
+      </section>
+
+      <section id="security">
+        <h2>11. Security</h2>
+        <p>We design Cubixora to minimize data exposure: cube solving and camera color recognition run locally on your device, local app preferences are stored in private app storage with cloud backup and device-to-device transfer disabled, WebView metrics reporting is opted out where supported, and third-party SDK network requests use encrypted HTTPS/TLS connections. Nevertheless, no method of electronic storage or transmission over the internet is 100% secure.</p>
+      </section>
+
+      <section id="changes-contact">
+        <h2>12. Changes to This Privacy Policy &amp; Contact Information</h2>
+        <p>We may update this Privacy Policy from time to time to reflect changes in our App, integrated SDKs, or applicable legal requirements. When we make updates, we will post the revised Privacy Policy at our hosted Privacy Policy URL and update the <strong>"Last Updated"</strong> date at the top of this page.</p>
+        <p>If you have any questions, concerns, or privacy requests regarding Cubixora or this Privacy Policy, please contact us:</p>
+        <div class="contact-box">
+          <ul>
+            <li><strong>Application:</strong> Cubixora (<code>com.cubixora.puzzlesolver</code>)</li>
+            <li><strong>Email:</strong> <a href="mailto:nampv7508@gmail.com">nampv7508@gmail.com</a></li>
+          </ul>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    <p>Cubixora (<code>com.cubixora.puzzlesolver</code>) · <a href="privacy-policy-vi.html" hreflang="vi">Xem bản Tiếng Việt</a> · <a href="mailto:nampv7508@gmail.com">nampv7508@gmail.com</a></p>
+  </footer>
+</body>
+</html>

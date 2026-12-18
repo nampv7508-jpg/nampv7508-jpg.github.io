@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Privacy Policy for the Perfect Stack Android app.">
+  <title>Perfect Stack Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172033;
+      --muted: #526078;
+      --accent: #087f70;
+      --line: #dce4eb;
+      --surface: #ffffff;
+      --page: #f2f6f8;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { background: var(--page); }
+
+    body {
+      margin: 0;
+      padding: clamp(16px, 4vw, 48px) 16px;
+      color: var(--ink);
+      background: var(--page);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      text-rendering: optimizeLegibility;
+    }
+
+    main {
+      width: min(100%, 820px);
+      margin: 0 auto;
+      padding: clamp(22px, 5vw, 52px);
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      box-shadow: 0 12px 36px rgb(23 32 51 / 7%);
+    }
+
+    header {
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    h1, h2 { line-height: 1.25; }
+
+    h1 {
+      margin: 0 0 16px;
+      font-size: clamp(2rem, 7vw, 2.8rem);
+      letter-spacing: -0.035em;
+    }
+
+    h2 {
+      margin: 34px 0 12px;
+      padding-top: 4px;
+      font-size: clamp(1.25rem, 4vw, 1.5rem);
+      letter-spacing: -0.015em;
+    }
+
+    p { margin: 0 0 16px; }
+
+    ul {
+      margin: 0 0 18px;
+      padding-left: 1.35rem;
+    }
+
+    li { margin: 8px 0; padding-left: 3px; }
+
+    a {
+      color: #05685e;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+      overflow-wrap: anywhere;
+    }
+
+    a:hover { color: #034c46; }
+
+    a:focus-visible {
+      outline: 3px solid #5bb9aa;
+      outline-offset: 3px;
+      border-radius: 2px;
+    }
+
+    .metadata {
+      display: grid;
+      gap: 7px;
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .metadata p { margin: 0; }
+
+    .intro {
+      margin-top: 22px;
+      color: var(--muted);
+    }
+
+    .contact-card {
+      margin-top: 18px;
+      padding: 16px 18px;
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+      background: #eef8f6;
+    }
+
+    .contact-card p { margin: 0; }
+
+    footer {
+      margin-top: 34px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    @media (max-width: 520px) {
+      body { padding: 0; background: var(--surface); }
+      main { padding: 24px 20px 32px; border: 0; border-radius: 0; box-shadow: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <header>
+        <h1>Perfect Stack Privacy Policy</h1>
+        <div class="metadata">
+          <p><strong>Effective date:</strong> <time datetime="2026-12-18">December 18, 2026</time></p>
+          <p><strong>App:</strong> Perfect Stack (Android package <code>com.stackora.perfectstack</code>)</p>
+          <p><strong>Privacy contact:</strong> <a href="mailto:nampv7508@gmail.com">nampv7508@gmail.com</a></p>
+        </div>
+        <p class="intro">This policy describes how the current Android app handles information. It applies to the Perfect Stack app identified above.</p>
+      </header>
+
+      <section aria-labelledby="local-data">
+        <h2 id="local-data">Information stored on your device by the game</h2>
+        <p>The game stores gameplay and preference data in Android private app storage using SharedPreferences. This includes scores and bests, heights, combos, totals, stars, daily mission progress and claim state, the current daily date key, skin unlocks and selection, language, sound and vibration settings, an active-run snapshot, and ad frequency timing. This data supports game features and is not sent to a Stackora/Perfect Stack game account or game server because the app has no account or game backend.</p>
+        <p>The active-run snapshot contains the current mode, score, run state, timer or challenge progress, and a bounded recent block history. It is kept so a paused or interrupted run can be resumed. The app disables Android backup. Local game data remains in the app's private storage until the app's data is cleared or the app is uninstalled. To delete it, clear Perfect Stack's storage in Android Settings or uninstall the app. The game has no account system, so it does not retain account data or provide an account-deletion workflow. Clearing app storage removes local game data; it does not delete data already handled by Google advertising services.</p>
+      </section>
+
+      <section aria-labelledby="ads-consent">
+        <h2 id="ads-consent">Google advertising and consent services</h2>
+        <p>The app includes Google Mobile Ads Next-Gen SDK (<code>ads-mobile-sdk</code>) for optional banner, interstitial and user-requested rewarded ads, and Google's User Messaging Platform (UMP) SDK for consent and privacy choices. The app requests ads only after UMP reports that ad requests are permitted. Ads may not be available because of consent status, network errors or no ad fill; gameplay remains available. UMP stores consent state as required to honor choices and determine whether a privacy-options entry point is required.</p>
+        <p>Google's published GMA Next-Gen disclosure says the SDK automatically collects and shares the following categories for advertising, analytics and fraud-prevention purposes:</p>
+        <ul>
+          <li><strong>Approximate location:</strong> the device IP address, which may be used to estimate general location. The app's own manifest does not request Android coarse or fine location permission; the ad SDK can still infer general location from an IP address.</li>
+          <li><strong>Product interactions:</strong> app launches, taps and video views.</li>
+          <li><strong>Diagnostics:</strong> app or SDK performance information such as crash logs, launch time, hang rate and energy usage.</li>
+          <li><strong>Device and account identifiers:</strong> Android advertising ID, App Set ID and, where applicable, identifiers related to signed-in accounts on the device.</li>
+        </ul>
+        <p>The actual data processed can depend on the user's device settings, consent choices, the publisher's AdMob configuration, and any future mediation or SDK additions. Google states that GMA data is encrypted in transit using TLS. Google handles data received by these services under its own terms and privacy disclosures. Review <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>, the <a href="https://developers.google.com/admob/android/next-gen/privacy/play-data-disclosure">GMA Next-Gen Google Play data disclosure</a>, and Google's <a href="https://developers.google.com/admob/android/next-gen/privacy">UMP setup and consent information</a>.</p>
+        <p>The game does not request precise location, contacts, photos, microphone, or an account sign-in. The advertising SDK's collection described above is separate from the local game progress. This policy does not promise that Google retains or deletes ad-related data on a particular schedule; consult Google's current terms for its retention and deletion controls.</p>
+      </section>
+
+      <section aria-labelledby="privacy-choices">
+        <h2 id="privacy-choices">Consent and privacy choices</h2>
+        <p>At launch the app refreshes UMP consent information, shows a required consent form when appropriate, and checks whether ads may be requested. If UMP says a privacy-options entry point is required, the app displays <strong>Settings → Manage ad privacy</strong> so the user can revisit the available choices. The options presented depend on the publisher's configured messages and the user's location and status. If consent cannot be refreshed, previously stored UMP status may still determine whether an ad request is allowed, as described by Google UMP. Users can also adjust Android advertising-ID controls in device settings.</p>
+      </section>
+
+      <section aria-labelledby="sharing-security">
+        <h2 id="sharing-security">Sharing and security</h2>
+        <p>The app's gameplay code does not transmit local game progress to the publisher or to a game server. When ad services are permitted and used, information described above is transmitted to Google for its advertising services. Google says GMA data is encrypted in transit with TLS. Local game information is in Android app-private preferences; this implementation does not add separate encryption at rest. Android's app sandbox controls access to that storage.</p>
+        <p>The app manifest requests internet and network-state access for the advertising and consent SDKs. It does not include Android location permissions. The final merged release manifest must be reviewed again because SDK versions may contribute additional permissions.</p>
+      </section>
+
+      <section aria-labelledby="children-audience">
+        <h2 id="children-audience">Children and intended audience</h2>
+        <p>The publisher has not yet confirmed the app's intended age groups. Before release, the publisher must make that decision and configure Play Console, AdMob and UMP consistently. If children are included in the target audience, additional Families policy, age-screening, ad-SDK certification and child-directed ad restrictions may apply. Contact the publisher using the address below if you have questions about the intended audience or this policy.</p>
+      </section>
+
+      <section aria-labelledby="contact-changes">
+        <h2 id="contact-changes">Contact and policy changes</h2>
+        <div class="contact-card">
+          <p>For privacy questions or requests about this app, email <a href="mailto:nampv7508@gmail.com">nampv7508@gmail.com</a>.</p>
+        </div>
+        <p>The publisher will update this policy when app behavior, SDKs or advertising configuration changes. Before Google Play release, the publisher must publish this app-specific policy on an active, public, non-geofenced HTTPS webpage and place that actual URL in Play Console and the app's release configuration.</p>
+      </section>
+
+      <footer>
+        <p>This policy applies to the Perfect Stack Android app identified at the top of this page.</p>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>

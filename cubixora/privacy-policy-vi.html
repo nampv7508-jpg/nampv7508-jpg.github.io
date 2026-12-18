@@ -1,160 +1,599 @@
-Chính Sách Quyền Riêng Tư cho Cubixora
-Tên ứng dụng: Cubixora
-Tên gói Android (Package Name): com.cubixora.puzzlesolver
-Đối tượng người dùng: Mọi lứa tuổi (Everyone / 3+, Mixed Audience)
-Email liên hệ: nampv7508@gmail.com
-Ngày hiệu lực: 17/12/2026
-Ngày cập nhật: 18/12/2026
-1. Giới thiệu
-Chính Sách Quyền Riêng Tư này mô tả cách Cubixora ("chúng tôi" hoặc "Ứng dụng") xử lý thông tin khi bạn sử dụng ứng dụng di động Android Cubixora (com.cubixora.puzzlesolver).
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chính Sách Quyền Riêng Tư cho Cubixora</title>
+  <meta name="description" content="Chính Sách Quyền Riêng Tư và Quyền Riêng Tư của Trẻ Em chính thức cho ứng dụng Android Cubixora (com.cubixora.puzzlesolver) dành cho Mọi lứa tuổi (Everyone / 3+).">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://nampv7508-jpg.github.io/cubixora/privacy-policy-vi.html">
+  <link rel="alternate" hreflang="en" href="https://nampv7508-jpg.github.io/cubixora/privacy-policy-en.html">
+  <link rel="alternate" hreflang="vi" href="https://nampv7508-jpg.github.io/cubixora/privacy-policy-vi.html">
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-muted: #f1f5f9;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --accent: #1d4ed8;
+      --accent-hover: #1e40af;
+      --accent-soft: #eff6ff;
+      --code-bg: #f1f5f9;
+      --code-text: #0f172a;
+    }
 
-Cubixora là ứng dụng giải khối lập phương 3x3 dành cho Mọi lứa tuổi (Everyone / 3+) — phù hợp với nhiều nhóm người dùng, bao gồm trẻ em và gia đình — với tính năng tùy chọn quét màu bằng camera trên thiết bị, chỉnh sửa 3D tương tác và hướng dẫn giải từng bước. Khi cài đặt hoặc sử dụng Cubixora, bạn ghi nhận các phương thức xử lý dữ liệu được mô tả trong Chính Sách Quyền Riêng Tư này.
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
 
-Chúng tôi không tuyên bố rằng không có dữ liệu nào được thu thập, xử lý hoặc chia sẻ khi bạn sử dụng Cubixora. Mặc dù nhà phát triển Cubixora không vận hành máy chủ backend và không yêu cầu tài khoản người dùng, Ứng dụng có tích hợp các SDK bên thứ ba của Google (Google Mobile Ads SDK và Google User Messaging Platform SDK); các SDK này có thể thu thập, xử lý và chia sẻ một số dữ liệu thiết bị, quảng cáo, chẩn đoán và dữ liệu liên quan đến sự đồng ý (consent) tùy theo các biện pháp bảo vệ nhóm tuổi, lựa chọn đồng ý của người dùng và chính sách của Google như chi tiết bên dưới.
+    html {
+      font-size: 16px;
+      scroll-behavior: smooth;
+    }
 
-2. Không có Tài khoản Người dùng và Không có Máy chủ Backend của Nhà phát triển
-Cubixora không cung cấp chức năng đăng ký người dùng, đăng nhập, hồ sơ đám mây, tính năng trò chuyện/mạng xã hội hay tài khoản người dùng, và chúng tôi không yêu cầu bạn cung cấp thông tin định danh cá nhân như họ tên, ngày sinh, địa chỉ bưu chính hoặc số điện thoại để sử dụng Ứng dụng. Cubixora không vận hành máy chủ backend thuộc sở hữu của nhà phát triển để tiếp nhận hoặc lưu trữ dữ liệu chơi hay dữ liệu từ màn hình độ tuổi.
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
 
-Thông tin cá nhân duy nhất mà chúng tôi có thể trực tiếp nhận được từ bạn là thông tin bạn tự nguyện gửi khi liên hệ hỗ trợ hoặc yêu cầu quyền riêng tư qua email (nampv7508@gmail.com).
+    .topbar {
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
 
-3. Thông tin Được Xử lý Cục bộ trên Thiết bị của Bạn
-3.1 Quyền Truy cập Camera và Quét Màu Trên Thiết bị (CameraX)
-Việc sử dụng Máy quét Camera (Camera Scanner) là hoàn toàn tùy chọn. Nếu bạn chọn quét khối bằng camera, Cubixora sẽ yêu cầu quyền CAMERA của Android tại thời điểm sử dụng.
-Cubixora sử dụng CameraX của Android để hiển thị bản xem trước camera trực tiếp và đọc các khung hình xem trước trong bộ nhớ trên thiết bị của bạn nhằm nhận diện 9 màu ô trên từng mặt khối.
-Mỗi bitmap khung hình xem trước được Cubixora đọc đều được phân tích cục bộ trong bộ nhớ thiết bị và được giải phóng (recycle) ngay lập tức sau khi lấy mẫu màu.
-Mã nguồn ứng dụng Cubixora không lưu ảnh hoặc video vào bộ nhớ lưu trữ của thiết bị và không chứa bất kỳ chức năng nào để tải lên, truyền đi hoặc chia sẻ hình ảnh camera tới máy chủ của chúng tôi hay bên thứ ba.
-Nếu bạn từ chối hoặc thu hồi quyền CAMERA, toàn bộ các chế độ nhập màu thủ công (3D, Từng mặt và Trải phẳng) vẫn sử dụng được đầy đủ.
-3.2 Cài đặt Ứng dụng, Nhóm Tuổi và Trạng thái Chơi Lưu trên Thiết bị (SharedPreferences)
-Để cung cấp chức năng ứng dụng và áp dụng cấu hình quảng cáo phù hợp độ tuổi cục bộ trên thiết bị của bạn, Cubixora lưu trữ các tùy chọn và trạng thái không mang tính định danh cá nhân trong các tệp SharedPreferences riêng tư của Android (MODE_PRIVATE):
+    .topbar-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
 
-Nhóm tuổi cục bộ (cubixora_age_gate_prefs): Chỉ lưu mã phân nhóm tuổi tổng quát (age_gate_tier: child, under_age_of_consent hoặc adult) suy ra từ Màn hình Độ tuổi Trung lập (Neutral Age Screen). Cubixora không lưu số tuổi chính xác hay ngày sinh của bạn và không truyền thông tin độ tuổi tới máy chủ của nhà phát triển.
-Ngôn ngữ hiển thị (rubik_prefs): Mã ngôn ngữ giao diện bạn đã chọn trong ứng dụng (lang_code).
-Trạng thái chơi, giao diện và hạn mức quảng cáo (rubik_monetization_prefs):
-Số lượt dùng Máy quét Camera miễn phí mỗi ngày và mốc ngày lịch để đặt lại hằng ngày.
-Giao diện khối 3D đang chọn, bộ đếm tiến trình mở khóa qua quảng cáo có thưởng và mốc thời gian hết hạn dùng thử 24 giờ.
-Bộ đếm số lần giải cục bộ và các mốc thời gian chỉ dùng để áp dụng giới hạn tần suất và thời gian chờ (cooldown) của quảng cáo Xen kẽ (Interstitial) và quảng cáo Có thưởng (Rewarded).
-Chỉ lưu trong bộ nhớ tạm (RAM): Trạng thái mở khóa Tự xoay (Auto-Play) nhận được sau khi xem quảng cáo Có thưởng tự nguyện chỉ được giữ trong bộ nhớ tạm (RAM) cho duy nhất phiên giải hiện tại và không được ghi vào bộ nhớ lưu trữ lâu dài.
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
 
-3.3 Lưu trữ Tùy chọn Đồng ý Quyền riêng tư (Google UMP)
-Khi thông báo đồng ý hoặc quyền riêng tư được áp dụng và bạn đưa ra hoặc cập nhật lựa chọn thông qua hộp thoại của Google, Google User Messaging Platform (UMP) SDK sẽ lưu trạng thái đồng ý và các chuỗi consent tiêu chuẩn cục bộ trên thiết bị của bạn để lựa chọn của bạn được tôn trọng ở các lần mở ứng dụng tiếp theo.
+    .brand-name {
+      font-size: 1.125rem;
+      font-weight: 700;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
 
-4. Không Sao lưu Đám mây (Cloud Backup) hoặc Chuyển Dữ liệu Giữa Thiết bị (Device-to-Device)
-Cubixora được cấu hình trong tệp manifest ứng dụng Android và các quy tắc sao lưu hệ thống nhằm vô hiệu hóa Android Auto Backup (sao lưu đám mây) và Chuyển dữ liệu giữa thiết bị (Device-to-Device / D2D transfer):
+    .brand-sub {
+      font-size: 0.875rem;
+      color: var(--text-muted);
+    }
 
-android:allowBackup="false" trong AndroidManifest.xml.
-Loại trừ tường minh toàn bộ các miền lưu trữ ứng dụng (root, file, database, sharedpref và external) trong backup_rules.xml (đối với Android 7.0–11 / API 24–30) và trong cả <cloud-backup> lẫn <device-transfer> tại data_extraction_rules.xml (đối với Android 12+ / API 31+).
-Do đó, Cubixora không sao lưu hoặc chuyển nhóm tuổi cục bộ, lựa chọn ngôn ngữ, tùy chọn giao diện hay trạng thái hạn mức quảng cáo sang bộ nhớ đám mây hoặc sang thiết bị khác. Các trạng thái cục bộ này chỉ có hiệu lực trên thiết bị hiện tại của bạn; nếu bạn gỡ cài đặt Ứng dụng, xóa dữ liệu ứng dụng hoặc đổi thiết bị, trạng thái cục bộ sẽ đặt lại và Màn hình Độ tuổi Trung lập sẽ hiển thị lại ở lần mở tiếp theo.
+    .lang-switch {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: var(--surface-muted);
+      padding: 4px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
 
-5. Các SDK Quảng cáo và Quản lý Đồng ý của Bên thứ ba (Google AdMob & Google UMP)
-Cubixora hiển thị quảng cáo Biểu ngữ (Banner), quảng cáo Xen kẽ có giới hạn tần suất (Interstitial) và quảng cáo Có thưởng hoàn toàn tự nguyện (Rewarded Ads) thông qua Google Mobile Ads SDK (com.google.android.gms:play-services-ads) — SDK quảng cáo tự chứng nhận theo Chương trình Gia đình của Google Play (Google Play Families Self-Certified Ads SDK) — kết hợp với Google User Messaging Platform (UMP) SDK (com.google.android.ump:user-messaging-platform) để quản lý sự đồng ý và gắn thẻ dưới độ tuổi đồng ý.
+    .lang-switch a,
+    .lang-switch span {
+      display: inline-block;
+      padding: 6px 12px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      border-radius: 7px;
+      text-decoration: none;
+      line-height: 1.2;
+    }
 
-5.1 Cách Cubixora Xử lý Quảng cáo
-Giới hạn Nội dung Quảng cáo Tối đa Mức G cho Mọi Nhóm Tuổi: Vì Cubixora là ứng dụng Mọi lứa tuổi (Everyone / 3+, Mixed Audience), Cubixora cấu hình Google Mobile Ads với RequestConfiguration.MAX_AD_CONTENT_RATING_G cho tất cả các trạng thái tuổi (UNKNOWN, CHILD, UNDER_AGE_OF_CONSENT và ADULT từ 16 tuổi trở lên).
-Không Khởi tạo UMP, AdMob hay Gửi Yêu cầu Quảng cáo Khi ở Trạng thái UNKNOWN: Trước khi người dùng hoàn tất Màn hình Độ tuổi Trung lập (Age Gate), trạng thái tuổi cục bộ là UNKNOWN (canInitializeAds = false). Trong trạng thái UNKNOWN, Cubixora không chạy luồng cập nhật/biểu mẫu đồng ý Google UMP, không khởi tạo Google Mobile Ads (MobileAds.initialize) và không gửi bất kỳ yêu cầu quảng cáo Biểu ngữ, Xen kẽ hay Có thưởng nào.
-Bảo vệ Theo Nhóm Tuổi (Trẻ em & Dưới Độ tuổi Đồng ý): Sau khi hoàn tất Age Gate, Cubixora áp dụng chính xác các thẻ xử lý quảng cáo cho từng nhóm tuổi và không bao giờ đặt đồng thời TFCD = TRUE cùng TFUA = TRUE:
-CHILD (dưới 13 tuổi / 1–12 tuổi): TFCD = TRUE, TFUA = UNSPECIFIED, tắt cá nhân hóa quảng cáo nhà phát hành (DISABLED), Google UMP setTagForUnderAgeOfConsent(true) và MaxAdContentRating = G.
-UNDER_AGE_OF_CONSENT (13–15 tuổi): TFCD = FALSE, TFUA = TRUE, tắt cá nhân hóa quảng cáo nhà phát hành (DISABLED), Google UMP setTagForUnderAgeOfConsent(true) và MaxAdContentRating = G.
-ADULT (16+ tuổi): TFCD = FALSE, TFUA = FALSE, cá nhân hóa quảng cáo nhà phát hành ở chế độ DEFAULT (phụ thuộc lựa chọn đồng ý UMP theo khu vực), Google UMP setTagForUnderAgeOfConsent(false) và MaxAdContentRating = G.
-Quảng cáo Có thưởng (Rewarded) Hoàn toàn Tự nguyện: Việc xem quảng cáo Có thưởng luôn là tùy chọn do người dùng chủ động đồng ý. Toàn bộ tính năng nhập màu thủ công và hướng dẫn giải khối 3D từng bước vẫn sử dụng được bình thường mà không cần xem quảng cáo Có thưởng.
-5.2 Dữ liệu Có thể Được Các SDK của Google Thu thập hoặc Chia sẻ
-Tùy theo các giới hạn bảo vệ nhóm tuổi, lựa chọn đồng ý của bạn, luật quyền riêng tư tại khu vực và cài đặt thiết bị, Google Mobile Ads SDK và Google UMP SDK có thể tự động thu thập, xử lý và chia sẻ một số thông tin với Google và các đối tác quảng cáo của Google nhằm phân phối quảng cáo phù hợp độ tuổi (quảng cáo không cá nhân hóa cho trẻ em/người dưới độ tuổi đồng ý, hoặc quảng cáo cá nhân hóa/không cá nhân hóa cho người dùng trưởng thành đủ điều kiện dựa trên sự đồng ý), đo lường hiệu suất quảng cáo, quản lý tuân thủ quy định và phòng chống gian lận, lạm dụng. Tùy theo nhóm tuổi và sự đồng ý, dữ liệu này có thể bao gồm:
+    .lang-switch .active {
+      background-color: var(--accent);
+      color: #ffffff;
+    }
 
-Mã định danh thiết bị và mã định danh khác: Advertising ID (AD_ID) của Android, App Set ID và các tín hiệu Android Privacy Sandbox / AdServices (ACCESS_ADSERVICES_AD_ID, ACCESS_ADSERVICES_ATTRIBUTION, ACCESS_ADSERVICES_TOPICS) khi được hệ điều hành hỗ trợ và phù hợp với các hạn chế dành cho trẻ em / lựa chọn đồng ý hiện hành.
-Vị trí gần đúng: Vị trí địa lý tương đối suy luận từ địa chỉ IP của bạn (Cubixora không yêu cầu quyền vị trí GPS hoặc quyền vị trí chính xác/tương đối của Android).
-Hoạt động và tương tác trong ứng dụng: Lượt hiển thị quảng cáo, lượt nhấp quảng cáo, sự kiện hoàn tất xem video quảng cáo và các sự kiện khởi chạy/tương tác cơ bản của ứng dụng.
-Thông tin ứng dụng, chẩn đoán và dữ liệu hiệu năng: Nhật ký sự cố (crash logs) của SDK, dữ liệu chẩn đoán tải quảng cáo, kiểu máy thiết bị, phiên bản hệ điều hành, trạng thái mạng và thông số hiệu năng.
-Tín hiệu đồng ý và tuân thủ quy định: Trạng thái đồng ý (consent status), cờ dưới độ tuổi đồng ý, yêu cầu consent theo khu vực và các chuỗi quyền riêng tư tiêu chuẩn (như IAB TCF hoặc tín hiệu quyền riêng tư cấp bang Hoa Kỳ) do Google UMP xử lý.
-Mọi kết nối mạng do Google Mobile Ads SDK và Google UMP SDK khởi tạo đều được mã hóa trong quá trình truyền bằng HTTPS/TLS. Cubixora cũng thiết lập android.webkit.WebView.MetricsOptOut = true để từ chối gửi dữ liệu đo lường WebView ở những nơi được hỗ trợ.
+    .lang-switch a {
+      color: var(--text-muted);
+    }
 
-5.3 Tài liệu Quyền Riêng Tư của Bên thứ ba
-Việc Google xử lý dữ liệu thu thập thông qua các SDK này tuân theo các chính sách riêng của Google:
+    .lang-switch a:hover,
+    .lang-switch a:focus-visible {
+      color: var(--accent);
+      background-color: var(--surface);
+    }
 
-Chính sách Quyền riêng tư của Google: https://policies.google.com/privacy
-Cách Google sử dụng thông tin từ các trang web hoặc ứng dụng sử dụng dịch vụ của Google: https://policies.google.com/technologies/partner-sites
-Cài đặt Quảng cáo của Google (Google Ads Settings): https://adssettings.google.com
-6. Quản lý Sự đồng ý (Consent), GDPR và Quyền Riêng Tư Cấp Bang Hoa Kỳ
-6.1 Màn hình Độ tuổi Trung lập và Xác nhận Đồng ý Trước khi Khởi tạo Quảng cáo
-Ở lần mở ứng dụng đầu tiên (hoặc bất cứ khi nào trạng thái tuổi cục bộ là UNKNOWN), Cubixora hiển thị Màn hình Độ tuổi Trung lập (Age Gate) trước hoàn toàn việc khởi chạy luồng đồng ý Google UMP hay khởi tạo Google Mobile Ads. Khi trạng thái tuổi vẫn là UNKNOWN, Cubixora không chạy cập nhật/biểu mẫu đồng ý UMP, không gọi MobileAds.initialize() và không gửi bất kỳ yêu cầu quảng cáo nào.
+    .container {
+      max-width: 860px;
+      margin: 28px auto 48px;
+      padding: 0 20px;
+    }
 
-Cubixora không đặt setTagForUnderAgeOfConsent(false) làm cấu hình áp dụng chung cho mọi người dùng. Chỉ sau khi hoàn tất Age Gate, Cubixora mới áp dụng RequestConfiguration theo đúng nhóm tuổi cho Google Mobile Ads và gọi Google User Messaging Platform (UMP) SDK với giá trị setTagForUnderAgeOfConsent(...) tương ứng từng nhóm (true cho CHILD <13 tuổi và UNDER_AGE_OF_CONSENT 13–15 tuổi; chỉ false cho ADULT từ 16 tuổi trở lên). Việc gọi MobileAds.initialize() và mọi yêu cầu quảng cáo Biểu ngữ, Xen kẽ, Có thưởng luôn bị kiểm soát bởi cả hai điều kiện: đã hoàn tất Age Gate (canInitializeAds == true) và trạng thái canRequestAds() == true từ UMP.
+    .document {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 36px 40px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
 
-6.2 Khu vực Kinh tế Châu Âu (EEA), Vương quốc Anh (UK) và Thụy Sĩ (GDPR)
-Đối với người dùng đủ điều kiện từ 16 tuổi trở lên tại EEA, Vương quốc Anh hoặc Thụy Sĩ, Cubixora sử dụng Google UMP để hiển thị thông báo đồng ý tuân thủ GDPR (theo cấu hình trong Google AdMob Privacy & Messaging) để người dùng có thể chọn đồng ý quảng cáo cá nhân hóa, quản lý tùy chọn nhà cung cấp và mục đích xử lý, hoặc từ chối đồng ý trước khi quảng cáo được yêu cầu. Đối với người dùng dưới 16 tuổi tại các khu vực này, Cubixora đặt UMP setTagForUnderAgeOfConsent(true) và chỉ yêu cầu quảng cáo không cá nhân hóa hạng G.
+    h1 {
+      margin: 0 0 20px;
+      font-size: 1.875rem;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
 
-Trong phạm vi áp dụng theo GDPR / UK GDPR / Swiss FADP, cơ sở pháp lý cho việc xử lý dữ liệu của Google và các đối tác quảng cáo bao gồm sự đồng ý (ví dụ: cho quảng cáo cá nhân hóa và truy cập mã định danh thiết bị khi được phép đối với người trưởng thành) và, khi được pháp luật hiện hành cùng thông báo đối tác cho phép, lợi ích hợp pháp (ví dụ: cho phòng chống gian lận và bảo mật). Người dùng đủ điều kiện có quyền rút lại hoặc thay đổi sự đồng ý bất cứ lúc nào mà không ảnh hưởng đến tính hợp pháp của việc xử lý trước thời điểm rút lại.
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px 20px;
+      background-color: var(--surface-muted);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-bottom: 28px;
+      font-size: 0.9375rem;
+    }
 
-6.3 Luật Quyền Riêng Tư Cấp Bang Hoa Kỳ (CCPA/CPRA và Các Bang Áp dụng)
-Đối với người dùng đủ điều kiện cư trú tại một bang Hoa Kỳ có luật quyền riêng tư người tiêu dùng hiện hành (như California theo CCPA/CPRA, Virginia, Colorado, Connecticut, Utah hoặc các bang Hoa Kỳ có quy định khác được cấu hình qua Google AdMob Privacy & Messaging), Cubixora sử dụng Google UMP để hiển thị thông báo quyền riêng tư cấp bang tương ứng và tùy chọn từ chối (opt-out) đối với việc "bán" ("sale") hoặc "chia sẻ" ("sharing") thông tin cá nhân cho quảng cáo mục tiêu / hành vi liên ngữ cảnh của các đối tác quảng cáo bên thứ ba.
+    .meta-item strong {
+      color: var(--text);
+    }
 
-Người dùng có thể thực hiện quyền từ chối (opt-out) hoặc cập nhật lựa chọn quyền riêng tư cấp bang Hoa Kỳ bất cứ lúc nào thông qua mục Tùy chọn quyền riêng tư (Privacy Options) trong ứng dụng (khi khả dụng tại khu vực của bạn) và thông qua cài đặt Advertising ID trên thiết bị Android. Cubixora không phân biệt đối xử với người dùng từ chối quảng cáo cá nhân hóa hoặc từ chối quảng cáo mục tiêu; toàn bộ tính năng giải khối cốt lõi vẫn sử dụng được bình thường.
+    .meta-item {
+      color: var(--text-muted);
+    }
 
-7. Quyền Riêng Tư của Bạn và Cách Quản lý Lựa chọn
-Tùy theo khu vực pháp lý nơi bạn sinh sống, bạn (hoặc phụ huynh/người giám hộ thay mặt cho trẻ em) có thể có quyền truy cập, chỉnh sửa, xóa, hạn chế hoặc phản đối việc xử lý dữ liệu cá nhân, quyền rút lại sự đồng ý, quyền từ chối quảng cáo mục tiêu / việc "bán" hoặc "chia sẻ" dữ liệu, và quyền khiếu nại lên cơ quan bảo vệ dữ liệu tại địa phương.
+    section {
+      margin-top: 28px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
 
-Bạn có thể trực tiếp kiểm soát cài đặt quyền riêng tư của mình bất cứ lúc nào:
+    section:first-of-type {
+      margin-top: 0;
+      padding-top: 0;
+      border-top: none;
+    }
 
-Tùy chọn Quyền riêng tư trong Ứng dụng (UMP): Tại các khu vực có quy định yêu cầu tùy chọn quyền riêng tư (như EEA, UK, Thụy Sĩ và các bang Hoa Kỳ áp dụng), hãy mở Cài đặt (Settings) trong Cubixora và chạm vào Tùy chọn quyền riêng tư (Privacy Options) để xem lại, thay đổi hoặc rút lại lựa chọn đồng ý/từ chối bất cứ lúc nào.
-Đặt lại hoặc Xóa Android Advertising ID: Mở Cài đặt Android → Google → Quảng cáo (hoặc Cài đặt → Quyền riêng tư → Quảng cáo, tùy dòng máy) để đặt lại Advertising ID, tắt cá nhân hóa quảng cáo hoặc xóa Advertising ID của bạn.
-Thu hồi Quyền Camera: Mở Cài đặt Android → Ứng dụng → Cubixora → Quyền → Máy ảnh (Camera) và chọn Không cho phép (Don't allow).
-Xóa Dữ liệu Ứng dụng Cục bộ & Đặt lại Nhóm Tuổi: Mở Cài đặt Android → Ứng dụng → Cubixora → Bộ nhớ → Xóa bộ nhớ / Xóa dữ liệu, hoặc gỡ cài đặt Cubixora khỏi thiết bị. Thao tác này sẽ xóa toàn bộ các tệp SharedPreferences cục bộ (bao gồm AgeTier cục bộ) và tệp lưu trạng thái consent UMP cục bộ trên thiết bị của bạn.
-Yêu cầu Hỗ trợ & Xóa Dữ liệu Trực tiếp: Nếu bạn đã liên hệ với chúng tôi qua email và muốn xem lại hoặc xóa nội dung trao đổi email của mình, vui lòng liên hệ nampv7508@gmail.com.
-8. Thời gian Lưu giữ Dữ liệu
-Khung hình xem trước Camera: Chỉ được xử lý tạm thời trong bộ nhớ thiết bị và được giải phóng (recycle) ngay lập tức; không bao giờ được Cubixora lưu giữ.
-Nhóm tuổi cục bộ, cài đặt ứng dụng và trạng thái chơi (SharedPreferences): Chỉ được lưu trên thiết bị của bạn cho đến khi bạn xóa dữ liệu ứng dụng Cubixora hoặc gỡ cài đặt Ứng dụng. Số tuổi chính xác và ngày sinh không bao giờ được lưu trữ.
-Trạng thái mở khóa Tự xoay (Auto-Play): Chỉ giữ trong bộ nhớ RAM tạm thời trong suốt một phiên giải đang hoạt động và tự động bị xóa khi phiên giải kết thúc hoặc khi đóng Ứng dụng.
-Dữ liệu của Google Mobile Ads & Google UMP SDK: Được Google và các đối tác quảng cáo của Google lưu giữ theo lịch lưu giữ và chính sách quyền riêng tư tương ứng của họ.
-Email hỗ trợ: Nếu bạn gửi email cho chúng tôi tại nampv7508@gmail.com, chúng tôi chỉ lưu giữ thư của bạn trong khoảng thời gian hợp lý cần thiết để giải quyết yêu cầu hoặc tuân thủ nghĩa vụ pháp lý, và sẽ xóa khi có yêu cầu đã được xác minh.
-9. Quyền Riêng Tư của Trẻ em & Thông tin Dành cho Phụ huynh
-Cubixora là ứng dụng giải đố theo chính sách Mọi lứa tuổi / Everyone (3+) / Mixed Audience (đối tượng hỗn hợp), phù hợp với trẻ em, thanh thiếu niên và người lớn. Chúng tôi cấu hình Cubixora nhằm tuân thủ Chính sách Gia đình của Google Play (Google Play Families Policy), đạo luật COPPA của Hoa Kỳ và các quy định bảo vệ độ tuổi đồng ý số của trẻ em tại Châu Âu (GDPR-K).
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.25rem;
+      line-height: 1.35;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
 
-9.1 Màn hình Độ tuổi Trung lập (Neutral Age Screen / Age Gate)
-Hiển thị Trước Mọi Luồng Đồng ý UMP, Khởi tạo AdMob và Yêu cầu Quảng cáo: Ở lần mở ứng dụng đầu tiên (hoặc sau khi xóa dữ liệu ứng dụng), trạng thái tuổi khởi đầu là UNKNOWN. Cho đến khi người dùng hoàn tất Màn hình Độ tuổi Trung lập, Cubixora không chạy cập nhật/biểu mẫu đồng ý Google UMP, không khởi tạo Google Mobile Ads và không gửi bất kỳ yêu cầu quảng cáo nào.
-Thiết kế Trung lập, Không Dẫn dắt: Màn hình Độ tuổi Trung lập hiển thị ô nhập số tuổi để trống (chấp nhận số nguyên hợp lệ từ 1 đến 120), không chọn sẵn độ tuổi mặc định và không có nội dung gợi ý hay dẫn dắt người dùng chọn nhóm tuổi cụ thể.
-Chỉ Lưu trữ Tối thiểu Cục bộ: Ngay khi xác nhận, Cubixora phân loại cục bộ độ tuổi vừa nhập thành một trong ba nhóm tuổi tổng quát đã hoàn tất (AgeTier: CHILD [<13], UNDER_AGE_OF_CONSENT [13–15], hoặc ADULT [16+]) và chỉ lưu khóa không định danh age_gate_tier trong tệp SharedPreferences riêng tư trên thiết bị (cubixora_age_gate_prefs, đã loại trừ khỏi sao lưu đám mây và chuyển dữ liệu giữa thiết bị). Cubixora lập tức hủy giá trị số tuổi vừa nhập, không lưu số tuổi chính xác hay ngày sinh và không gửi dữ liệu tuổi tới máy chủ của nhà phát triển.
-9.2 Các Biện pháp Bảo vệ Quảng cáo & UMP Theo 4 Trạng thái Tuổi
-Trạng thái tuổi (AgeTier)	Khởi tạo UMP & AdMob / Yêu cầu quảng cáo	AdMob TFCD & TFUA	Thẻ UMP setTagForUnderAgeOfConsent	Mức nội dung quảng cáo & Cá nhân hóa
-UNKNOWN
-(Chưa hoàn tất Age Gate)	Bị chặn (canInitializeAds = false): không chạy cập nhật/biểu mẫu UMP, không khởi tạo AdMob và không gửi yêu cầu quảng cáo cho đến khi hoàn tất Age Gate.	Mặc định đóng an toàn (fail-closed):
-TFCD = TRUE
-TFUA = UNSPECIFIED	Mặc định đóng an toàn: true
-(Không gọi luồng consent UMP khi ở trạng thái UNKNOWN)	G (MAX_AD_CONTENT_RATING_G)
-Cá nhân hóa: DISABLED
-(Không gửi yêu cầu quảng cáo)
-CHILD
-(<13 tuổi / 1–12 tuổi)	Chỉ cho phép sau khi hoàn tất Age Gate và UMP xác nhận canRequestAds() == true.	TFCD = TRUE
-TFUA = UNSPECIFIED	setTagForUnderAgeOfConsent(true)	G (MAX_AD_CONTENT_RATING_G)
-Cá nhân hóa: DISABLED
-(Chỉ quảng cáo hạng G, không cá nhân hóa)
-UNDER_AGE_OF_CONSENT
-(13–15 tuổi)	Chỉ cho phép sau khi hoàn tất Age Gate và UMP xác nhận canRequestAds() == true.	TFCD = FALSE
-TFUA = TRUE	setTagForUnderAgeOfConsent(true)	G (MAX_AD_CONTENT_RATING_G)
-Cá nhân hóa: DISABLED
-(Chỉ quảng cáo hạng G, không cá nhân hóa)
-ADULT
-(16+ tuổi / 16–120 tuổi)	Chỉ cho phép sau khi hoàn tất Age Gate và UMP xác nhận canRequestAds() == true.	TFCD = FALSE
-TFUA = FALSE	setTagForUnderAgeOfConsent(false)
-(Chỉ áp dụng cho nhóm ADULT 16+; áp dụng quy trình consent GDPR / Bang Hoa Kỳ theo khu vực)	G (MAX_AD_CONTENT_RATING_G)
-Cá nhân hóa: DEFAULT
-(Phụ thuộc lựa chọn consent UMP; nội dung quảng cáo vẫn khóa trần mức G cho hạng Everyone / 3+)
-Cam kết Tuân thủ Chính: Cubixora không bao giờ đặt đồng thời TFCD = TRUE và TFUA = TRUE, không đặt setTagForUnderAgeOfConsent(false) làm cấu hình chung cho mọi người dùng, chặn toàn bộ cập nhật consent UMP, khởi tạo AdMob và mọi yêu cầu quảng cáo khi ở trạng thái UNKNOWN, đồng thời áp dụng giới hạn MAX_AD_CONTENT_RATING_G cho mọi trạng thái tuổi.
+    h3 {
+      margin: 20px 0 8px;
+      font-size: 1.05rem;
+      line-height: 1.4;
+      color: var(--text);
+    }
 
-9.3 Không Thu thập Trực tiếp Thông tin Cá nhân của Trẻ em
-Cubixora không có tài khoản người dùng, không có tính năng mạng xã hội/trò chuyện, không yêu cầu quyền vị trí và không vận hành máy chủ backend của nhà phát triển. Chúng tôi không cố ý thu thập trực tiếp thông tin cá nhân từ trẻ em dưới 13 tuổi (hoặc dưới độ tuổi đồng ý số hiện hành). Mọi quảng cáo hiển thị cho trẻ em đều được phân phối qua Google Mobile Ads SDK (SDK tự chứng nhận Google Play Families) với cấu hình xử lý dành cho trẻ em / dưới độ tuổi đồng ý, không cá nhân hóa và giới hạn nội dung nghiêm ngặt ở mức G.
+    p {
+      margin: 0 0 12px;
+      color: var(--text);
+    }
 
-9.4 Quyền và Công cụ Kiểm soát Dành cho Phụ huynh và Người giám hộ
-Phụ huynh và người giám hộ hợp pháp có quyền xem xét, kiểm soát và bảo vệ trải nghiệm của trẻ khi sử dụng Cubixora:
+    p:last-child {
+      margin-bottom: 0;
+    }
 
-Đặt lại Nhóm Tuổi hoặc Xóa Dữ liệu Cục bộ: Xóa dữ liệu lưu trữ của Cubixora tại Cài đặt Android → Ứng dụng → Cubixora → Bộ nhớ → Xóa bộ nhớ / Xóa dữ liệu (hoặc gỡ cài đặt rồi cài đặt lại Ứng dụng). Thao tác này xóa ngay toàn bộ dữ liệu cục bộ và hiển thị lại Màn hình Độ tuổi Trung lập ở lần mở tiếp theo.
-Kiểm soát Quyền Camera: Từ chối hoặc thu hồi quyền CAMERA trong Cài đặt Android bất cứ lúc nào; trẻ vẫn sử dụng được đầy đủ mọi tính năng giải khối thủ công mà không cần camera.
-Kiểm soát ở Cấp Thiết bị: Sử dụng cài đặt thiết bị Android (như đặt lại/xóa Advertising ID) và công cụ kiểm soát của phụ huynh trên nền tảng (như Google Family Link) để giám sát việc sử dụng thiết bị.
-Liên hệ Về Thông tin của Trẻ em: Nếu bạn là phụ huynh hoặc người giám hộ và có câu hỏi về Quyền Riêng Tư của Trẻ em, hoặc tin rằng trẻ đã gửi thông tin cá nhân cho chúng tôi (ví dụ qua email), vui lòng liên hệ nampv7508@gmail.com để chúng tôi kịp thời kiểm tra và xóa mọi nội dung trao đổi liên quan.
-10. Chuyển Dữ liệu Quốc tế
-Cubixora không vận hành máy chủ của nhà phát triển. Tuy nhiên, Google và các đối tác quảng cáo của Google (thông qua Google Mobile Ads SDK và Google UMP SDK) có thể xử lý và chuyển dữ liệu trên các máy chủ đặt ngoài quốc gia cư trú của bạn, bao gồm Hoa Kỳ và các khu vực pháp lý khác nơi luật bảo vệ dữ liệu có thể khác với quốc gia của bạn. Khi pháp luật yêu cầu, Google áp dụng các cơ chế chuyển dữ liệu được phê duyệt như mô tả trong Chính sách Quyền riêng tư của Google.
+    ul, ol {
+      margin: 8px 0 14px;
+      padding-left: 22px;
+    }
 
-11. Bảo mật
-Chúng tôi thiết kế Cubixora nhằm giảm thiểu mức độ phơi nhiễm dữ liệu: quá trình giải khối và nhận diện màu camera chạy cục bộ trên thiết bị của bạn, tùy chọn ứng dụng và nhóm tuổi tổng quát được lưu trong bộ nhớ riêng tư của ứng dụng với sao lưu đám mây và chuyển dữ liệu giữa thiết bị đã bị tắt, báo cáo chỉ số WebView được tắt ở nơi được hỗ trợ và các yêu cầu mạng của SDK bên thứ ba sử dụng kết nối mã hóa HTTPS/TLS. Tuy vậy, không có phương thức lưu trữ điện tử hoặc truyền tải dữ liệu nào qua internet là an toàn tuyệt đối 100%.
+    li {
+      margin-bottom: 8px;
+    }
 
-12. Thay đổi Chính Sách Quyền Riêng Tư này & Thông tin Liên hệ
-Chúng tôi có thể cập nhật Chính Sách Quyền Riêng Tư này theo thời gian để phản ánh các thay đổi của Ứng dụng, các SDK tích hợp hoặc yêu cầu pháp lý hiện hành. Khi có cập nhật, chúng tôi sẽ đăng bản Chính Sách Quyền Riêng Tư sửa đổi tại URL Chính Sách Quyền Riêng Tư được lưu trữ công khai và cập nhật "Ngày cập nhật" ở đầu trang này.
+    li:last-child {
+      margin-bottom: 0;
+    }
 
-Nếu bạn có bất kỳ câu hỏi, quan ngại, thắc mắc của phụ huynh hoặc yêu cầu nào liên quan đến quyền riêng tư đối với Cubixora hoặc Chính Sách Quyền Riêng Tư này, vui lòng liên hệ với chúng tôi:
+    ul ul {
+      margin-top: 6px;
+      margin-bottom: 6px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-size: 0.875em;
+      background-color: var(--code-bg);
+      color: var(--code-text);
+      padding: 2px 6px;
+      border-radius: 5px;
+      word-break: break-word;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      word-break: break-word;
+    }
+
+    a:hover,
+    a:focus-visible {
+      color: var(--accent-hover);
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin: 14px 0 16px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 680px;
+      font-size: 0.875rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background-color: var(--surface-muted);
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .note-box,
+    .contact-box {
+      margin-top: 14px;
+      padding: 14px 18px;
+      background-color: var(--accent-soft);
+      border: 1px solid #bfdbfe;
+      border-radius: 10px;
+    }
+
+    .contact-box ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    footer {
+      max-width: 860px;
+      margin: 0 auto 40px;
+      padding: 0 20px;
+      text-align: center;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        margin: 16px auto 32px;
+        padding: 0 12px;
+      }
+
+      .document {
+        padding: 22px 18px;
+        border-radius: 10px;
+      }
+
+      h1 {
+        font-size: 1.5rem;
+      }
+
+      h2 {
+        font-size: 1.15rem;
+      }
+
+      .topbar-inner {
+        padding: 12px 14px;
+      }
+    }
+
+    @media print {
+      .topbar {
+        position: static;
+        border-bottom: none;
+      }
+
+      .lang-switch {
+        display: none;
+      }
+
+      body {
+        background-color: #ffffff;
+      }
+
+      .document {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-name">Cubixora</span>
+        <span class="brand-sub">Chính Sách Quyền Riêng Tư</span>
+      </div>
+      <nav class="lang-switch" aria-label="Chọn ngôn ngữ">
+        <a href="privacy-policy-en.html" hreflang="en">English</a>
+        <span class="active" aria-current="page">Tiếng Việt</span>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="document">
+      <h1>Chính Sách Quyền Riêng Tư cho Cubixora</h1>
+
+      <div class="meta-grid" aria-label="Thông tin tài liệu">
+        <div class="meta-item"><strong>Tên ứng dụng:</strong> Cubixora</div>
+        <div class="meta-item"><strong>Tên gói Android (Package Name):</strong> <code>com.cubixora.puzzlesolver</code></div>
+        <div class="meta-item"><strong>Đối tượng người dùng:</strong> Mọi lứa tuổi (Everyone / 3+, Mixed Audience)</div>
+        <div class="meta-item"><strong>Email liên hệ:</strong> <a href="mailto:nampv7508@gmail.com">nampv7508@gmail.com</a></div>
+        <div class="meta-item"><strong>Ngày hiệu lực:</strong> 17/12/2026</div>
+        <div class="meta-item"><strong>Ngày cập nhật:</strong> 18/12/2026</div>
+      </div>
+
+      <section id="gioi-thieu">
+        <h2>1. Giới thiệu</h2>
+        <p>Chính Sách Quyền Riêng Tư này mô tả cách <strong>Cubixora</strong> ("chúng tôi" hoặc "Ứng dụng") xử lý thông tin khi bạn sử dụng ứng dụng di động Android Cubixora (<code>com.cubixora.puzzlesolver</code>).</p>
+        <p>Cubixora là ứng dụng giải khối lập phương 3x3 dành cho <strong>Mọi lứa tuổi (Everyone / 3+)</strong> — phù hợp với nhiều nhóm người dùng, bao gồm trẻ em và gia đình — với tính năng tùy chọn quét màu bằng camera trên thiết bị, chỉnh sửa 3D tương tác và hướng dẫn giải từng bước. Khi cài đặt hoặc sử dụng Cubixora, bạn ghi nhận các phương thức xử lý dữ liệu được mô tả trong Chính Sách Quyền Riêng Tư này.</p>
+        <p>Chúng tôi <strong>không</strong> tuyên bố rằng không có dữ liệu nào được thu thập, xử lý hoặc chia sẻ khi bạn sử dụng Cubixora. Mặc dù nhà phát triển Cubixora không vận hành máy chủ backend và không yêu cầu tài khoản người dùng, Ứng dụng có tích hợp các SDK bên thứ ba của Google (<strong>Google Mobile Ads SDK</strong> và <strong>Google User Messaging Platform SDK</strong>); các SDK này có thể thu thập, xử lý và chia sẻ một số dữ liệu thiết bị, quảng cáo, chẩn đoán và dữ liệu liên quan đến sự đồng ý (consent) tùy theo các biện pháp bảo vệ nhóm tuổi, lựa chọn đồng ý của người dùng và chính sách của Google như chi tiết bên dưới.</p>
+      </section>
+
+      <section id="khong-tai-khoan">
+        <h2>2. Không có Tài khoản Người dùng và Không có Máy chủ Backend của Nhà phát triển</h2>
+        <p>Cubixora <strong>không</strong> cung cấp chức năng đăng ký người dùng, đăng nhập, hồ sơ đám mây, tính năng trò chuyện/mạng xã hội hay tài khoản người dùng, và chúng tôi <strong>không</strong> yêu cầu bạn cung cấp thông tin định danh cá nhân như họ tên, ngày sinh, địa chỉ bưu chính hoặc số điện thoại để sử dụng Ứng dụng. Cubixora không vận hành máy chủ backend thuộc sở hữu của nhà phát triển để tiếp nhận hoặc lưu trữ dữ liệu chơi hay dữ liệu từ màn hình độ tuổi.</p>
+        <p>Thông tin cá nhân duy nhất mà chúng tôi có thể trực tiếp nhận được từ bạn là thông tin bạn tự nguyện gửi khi liên hệ hỗ trợ hoặc yêu cầu quyền riêng tư qua email (<a href="mailto:nampv7508@gmail.com">nampv7508@gmail.com</a>).</p>
+      </section>
+
+      <section id="xu-ly-cuc-bo">
+        <h2>3. Thông tin Được Xử lý Cục bộ trên Thiết bị của Bạn</h2>
+
+        <h3>3.1 Quyền Truy cập Camera và Quét Màu Trên Thiết bị (CameraX)</h3>
+        <ul>
+          <li>Việc sử dụng <strong>Máy quét Camera (Camera Scanner)</strong> là hoàn toàn tùy chọn. Nếu bạn chọn quét khối bằng camera, Cubixora sẽ yêu cầu quyền <code>CAMERA</code> của Android tại thời điểm sử dụng.</li>
+          <li>Cubixora sử dụng <strong>CameraX</strong> của Android để hiển thị bản xem trước camera trực tiếp và đọc các khung hình xem trước trong bộ nhớ trên thiết bị của bạn nhằm nhận diện 9 màu ô trên từng mặt khối.</li>
+          <li>Mỗi bitmap khung hình xem trước được Cubixora đọc đều được phân tích cục bộ trong bộ nhớ thiết bị và được giải phóng (<code>recycle</code>) ngay lập tức sau khi lấy mẫu màu.</li>
+          <li>Mã nguồn ứng dụng Cubixora <strong>không</strong> lưu ảnh hoặc video vào bộ nhớ lưu trữ của thiết bị và <strong>không</strong> chứa bất kỳ chức năng nào để tải lên, truyền đi hoặc chia sẻ hình ảnh camera tới máy chủ của chúng tôi hay bên thứ ba.</li>
+          <li>Nếu bạn từ chối hoặc thu hồi quyền <code>CAMERA</code>, toàn bộ các chế độ nhập màu thủ công (3D, Từng mặt và Trải phẳng) vẫn sử dụng được đầy đủ.</li>
+        </ul>
+
+        <h3>3.2 Cài đặt Ứng dụng, Nhóm Tuổi và Trạng thái Chơi Lưu trên Thiết bị (<code>SharedPreferences</code>)</h3>
+        <p>Để cung cấp chức năng ứng dụng và áp dụng cấu hình quảng cáo phù hợp độ tuổi cục bộ trên thiết bị của bạn, Cubixora lưu trữ các tùy chọn và trạng thái không mang tính định danh cá nhân trong các tệp <code>SharedPreferences</code> riêng tư của Android (<code>MODE_PRIVATE</code>):</p>
+        <ul>
+          <li><strong>Nhóm tuổi cục bộ (<code>cubixora_age_gate_prefs</code>):</strong> Chỉ lưu mã phân nhóm tuổi tổng quát (<code>age_gate_tier</code>: <code>child</code>, <code>under_age_of_consent</code> hoặc <code>adult</code>) suy ra từ Màn hình Độ tuổi Trung lập (Neutral Age Screen). Cubixora <strong>không</strong> lưu số tuổi chính xác hay ngày sinh của bạn và không truyền thông tin độ tuổi tới máy chủ của nhà phát triển.</li>
+          <li><strong>Ngôn ngữ hiển thị (<code>rubik_prefs</code>):</strong> Mã ngôn ngữ giao diện bạn đã chọn trong ứng dụng (<code>lang_code</code>).</li>
+          <li><strong>Trạng thái chơi, giao diện và hạn mức quảng cáo (<code>rubik_monetization_prefs</code>):</strong>
+            <ul>
+              <li>Số lượt dùng Máy quét Camera miễn phí mỗi ngày và mốc ngày lịch để đặt lại hằng ngày.</li>
+              <li>Giao diện khối 3D đang chọn, bộ đếm tiến trình mở khóa qua quảng cáo có thưởng và mốc thời gian hết hạn dùng thử 24 giờ.</li>
+              <li>Bộ đếm số lần giải cục bộ và các mốc thời gian chỉ dùng để áp dụng giới hạn tần suất và thời gian chờ (cooldown) của quảng cáo Xen kẽ (Interstitial) và quảng cáo Có thưởng (Rewarded).</li>
+            </ul>
+          </li>
+        </ul>
+        <p><strong>Chỉ lưu trong bộ nhớ tạm (RAM):</strong> Trạng thái mở khóa Tự xoay (Auto-Play) nhận được sau khi xem quảng cáo Có thưởng tự nguyện chỉ được giữ trong bộ nhớ tạm (RAM) cho duy nhất phiên giải hiện tại và không được ghi vào bộ nhớ lưu trữ lâu dài.</p>
+
+        <h3>3.3 Lưu trữ Tùy chọn Đồng ý Quyền riêng tư (Google UMP)</h3>
+        <p>Khi thông báo đồng ý hoặc quyền riêng tư được áp dụng và bạn đưa ra hoặc cập nhật lựa chọn thông qua hộp thoại của Google, <strong>Google User Messaging Platform (UMP) SDK</strong> sẽ lưu trạng thái đồng ý và các chuỗi consent tiêu chuẩn cục bộ trên thiết bị của bạn để lựa chọn của bạn được tôn trọng ở các lần mở ứng dụng tiếp theo.</p>
+      </section>
+
+      <section id="khong-sao-luu">
+        <h2>4. Không Sao lưu Đám mây (Cloud Backup) hoặc Chuyển Dữ liệu Giữa Thiết bị (Device-to-Device)</h2>
+        <p>Cubixora được cấu hình trong tệp manifest ứng dụng Android và các quy tắc sao lưu hệ thống nhằm <strong>vô hiệu hóa Android Auto Backup (sao lưu đám mây) và Chuyển dữ liệu giữa thiết bị (Device-to-Device / D2D transfer)</strong>:</p>
+        <ul>
+          <li><code>android:allowBackup="false"</code> trong <code>AndroidManifest.xml</code>.</li>
+          <li>Loại trừ tường minh toàn bộ các miền lưu trữ ứng dụng (<code>root</code>, <code>file</code>, <code>database</code>, <code>sharedpref</code> và <code>external</code>) trong <code>backup_rules.xml</code> (đối với Android 7.0–11 / API 24–30) và trong cả <code>&lt;cloud-backup&gt;</code> lẫn <code>&lt;device-transfer&gt;</code> tại <code>data_extraction_rules.xml</code> (đối với Android 12+ / API 31+).</li>
+        </ul>
+        <p>Do đó, Cubixora <strong>không</strong> sao lưu hoặc chuyển nhóm tuổi cục bộ, lựa chọn ngôn ngữ, tùy chọn giao diện hay trạng thái hạn mức quảng cáo sang bộ nhớ đám mây hoặc sang thiết bị khác. Các trạng thái cục bộ này chỉ có hiệu lực trên thiết bị hiện tại của bạn; nếu bạn gỡ cài đặt Ứng dụng, xóa dữ liệu ứng dụng hoặc đổi thiết bị, trạng thái cục bộ sẽ đặt lại và Màn hình Độ tuổi Trung lập sẽ hiển thị lại ở lần mở tiếp theo.</p>
+      </section>
+
+      <section id="sdk-ben-thu-ba">
+        <h2>5. Các SDK Quảng cáo và Quản lý Đồng ý của Bên thứ ba (Google AdMob &amp; Google UMP)</h2>
+        <p>Cubixora hiển thị quảng cáo <strong>Biểu ngữ (Banner)</strong>, quảng cáo <strong>Xen kẽ có giới hạn tần suất (Interstitial)</strong> và quảng cáo <strong>Có thưởng hoàn toàn tự nguyện (Rewarded Ads)</strong> thông qua <strong>Google Mobile Ads SDK (<code>com.google.android.gms:play-services-ads</code>)</strong> — SDK quảng cáo tự chứng nhận theo Chương trình Gia đình của Google Play (Google Play Families Self-Certified Ads SDK) — kết hợp với <strong>Google User Messaging Platform (UMP) SDK (<code>com.google.android.ump:user-messaging-platform</code>)</strong> để quản lý sự đồng ý và gắn thẻ dưới độ tuổi đồng ý.</p>
+
+        <h3>5.1 Cách Cubixora Xử lý Quảng cáo</h3>
+        <ul>
+          <li><strong>Giới hạn Nội dung Quảng cáo Tối đa Mức <code>G</code> cho Mọi Nhóm Tuổi:</strong> Vì Cubixora là ứng dụng Mọi lứa tuổi (<code>Everyone / 3+</code>, Mixed Audience), Cubixora cấu hình Google Mobile Ads với <code>RequestConfiguration.MAX_AD_CONTENT_RATING_G</code> cho <strong>tất cả</strong> các trạng thái tuổi (<code>UNKNOWN</code>, <code>CHILD</code>, <code>UNDER_AGE_OF_CONSENT</code> và <code>ADULT</code> từ 16 tuổi trở lên).</li>
+          <li><strong>Không Khởi tạo UMP, AdMob hay Gửi Yêu cầu Quảng cáo Khi ở Trạng thái <code>UNKNOWN</code>:</strong> Trước khi người dùng hoàn tất Màn hình Độ tuổi Trung lập (Age Gate), trạng thái tuổi cục bộ là <code>UNKNOWN</code> (<code>canInitializeAds = false</code>). Trong trạng thái <code>UNKNOWN</code>, Cubixora <strong>không</strong> chạy luồng cập nhật/biểu mẫu đồng ý Google UMP, <strong>không</strong> khởi tạo Google Mobile Ads (<code>MobileAds.initialize</code>) và <strong>không</strong> gửi bất kỳ yêu cầu quảng cáo Biểu ngữ, Xen kẽ hay Có thưởng nào.</li>
+          <li><strong>Bảo vệ Theo Nhóm Tuổi (Trẻ em &amp; Dưới Độ tuổi Đồng ý):</strong> Sau khi hoàn tất Age Gate, Cubixora áp dụng chính xác các thẻ xử lý quảng cáo cho từng nhóm tuổi và không bao giờ đặt đồng thời <code>TFCD = TRUE</code> cùng <code>TFUA = TRUE</code>:
+            <ul>
+              <li><code>CHILD</code> (dưới 13 tuổi / 1–12 tuổi): <code>TFCD = TRUE</code>, <code>TFUA = UNSPECIFIED</code>, tắt cá nhân hóa quảng cáo nhà phát hành (<code>DISABLED</code>), Google UMP <code>setTagForUnderAgeOfConsent(true)</code> và <code>MaxAdContentRating = G</code>.</li>
+              <li><code>UNDER_AGE_OF_CONSENT</code> (13–15 tuổi): <code>TFCD = FALSE</code>, <code>TFUA = TRUE</code>, tắt cá nhân hóa quảng cáo nhà phát hành (<code>DISABLED</code>), Google UMP <code>setTagForUnderAgeOfConsent(true)</code> và <code>MaxAdContentRating = G</code>.</li>
+              <li><code>ADULT</code> (16+ tuổi): <code>TFCD = FALSE</code>, <code>TFUA = FALSE</code>, cá nhân hóa quảng cáo nhà phát hành ở chế độ <code>DEFAULT</code> (phụ thuộc lựa chọn đồng ý UMP theo khu vực), Google UMP <code>setTagForUnderAgeOfConsent(false)</code> và <code>MaxAdContentRating = G</code>.</li>
+            </ul>
+          </li>
+          <li><strong>Quảng cáo Có thưởng (Rewarded) Hoàn toàn Tự nguyện:</strong> Việc xem quảng cáo Có thưởng luôn là tùy chọn do người dùng chủ động đồng ý. Toàn bộ tính năng nhập màu thủ công và hướng dẫn giải khối 3D từng bước vẫn sử dụng được bình thường mà không cần xem quảng cáo Có thưởng.</li>
+        </ul>
+
+        <h3>5.2 Dữ liệu Có thể Được Các SDK của Google Thu thập hoặc Chia sẻ</h3>
+        <p>Tùy theo các giới hạn bảo vệ nhóm tuổi, lựa chọn đồng ý của bạn, luật quyền riêng tư tại khu vực và cài đặt thiết bị, Google Mobile Ads SDK và Google UMP SDK có thể tự động thu thập, xử lý và chia sẻ một số thông tin với Google và các đối tác quảng cáo của Google nhằm phân phối quảng cáo phù hợp độ tuổi (quảng cáo không cá nhân hóa cho trẻ em/người dưới độ tuổi đồng ý, hoặc quảng cáo cá nhân hóa/không cá nhân hóa cho người dùng trưởng thành đủ điều kiện dựa trên sự đồng ý), đo lường hiệu suất quảng cáo, quản lý tuân thủ quy định và phòng chống gian lận, lạm dụng. Tùy theo nhóm tuổi và sự đồng ý, dữ liệu này có thể bao gồm:</p>
+        <ul>
+          <li><strong>Mã định danh thiết bị và mã định danh khác:</strong> <strong>Advertising ID (<code>AD_ID</code>)</strong> của Android, App Set ID và các tín hiệu Android Privacy Sandbox / AdServices (<code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code>) khi được hệ điều hành hỗ trợ và phù hợp với các hạn chế dành cho trẻ em / lựa chọn đồng ý hiện hành.</li>
+          <li><strong>Vị trí gần đúng:</strong> Vị trí địa lý tương đối suy luận từ địa chỉ IP của bạn (Cubixora <strong>không</strong> yêu cầu quyền vị trí GPS hoặc quyền vị trí chính xác/tương đối của Android).</li>
+          <li><strong>Hoạt động và tương tác trong ứng dụng:</strong> Lượt hiển thị quảng cáo, lượt nhấp quảng cáo, sự kiện hoàn tất xem video quảng cáo và các sự kiện khởi chạy/tương tác cơ bản của ứng dụng.</li>
+          <li><strong>Thông tin ứng dụng, chẩn đoán và dữ liệu hiệu năng:</strong> Nhật ký sự cố (crash logs) của SDK, dữ liệu chẩn đoán tải quảng cáo, kiểu máy thiết bị, phiên bản hệ điều hành, trạng thái mạng và thông số hiệu năng.</li>
+          <li><strong>Tín hiệu đồng ý và tuân thủ quy định:</strong> Trạng thái đồng ý (consent status), cờ dưới độ tuổi đồng ý, yêu cầu consent theo khu vực và các chuỗi quyền riêng tư tiêu chuẩn (như IAB TCF hoặc tín hiệu quyền riêng tư cấp bang Hoa Kỳ) do Google UMP xử lý.</li>
+        </ul>
+        <p>Mọi kết nối mạng do Google Mobile Ads SDK và Google UMP SDK khởi tạo đều được mã hóa trong quá trình truyền bằng HTTPS/TLS. Cubixora cũng thiết lập <code>android.webkit.WebView.MetricsOptOut = true</code> để từ chối gửi dữ liệu đo lường WebView ở những nơi được hỗ trợ.</p>
+
+        <h3>5.3 Tài liệu Quyền Riêng Tư của Bên thứ ba</h3>
+        <p>Việc Google xử lý dữ liệu thu thập thông qua các SDK này tuân theo các chính sách riêng của Google:</p>
+        <ul>
+          <li><strong>Chính sách Quyền riêng tư của Google:</strong> <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+          <li><strong>Cách Google sử dụng thông tin từ các trang web hoặc ứng dụng sử dụng dịch vụ của Google:</strong> <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a></li>
+          <li><strong>Cài đặt Quảng cáo của Google (Google Ads Settings):</strong> <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">https://adssettings.google.com</a></li>
+        </ul>
+      </section>
+
+      <section id="quan-ly-consent">
+        <h2>6. Quản lý Sự đồng ý (Consent), GDPR và Quyền Riêng Tư Cấp Bang Hoa Kỳ</h2>
+
+        <h3>6.1 Màn hình Độ tuổi Trung lập và Xác nhận Đồng ý Trước khi Khởi tạo Quảng cáo</h3>
+        <p>Ở lần mở ứng dụng đầu tiên (hoặc bất cứ khi nào trạng thái tuổi cục bộ là <code>UNKNOWN</code>), Cubixora hiển thị <strong>Màn hình Độ tuổi Trung lập (Age Gate)</strong> trước hoàn toàn việc khởi chạy luồng đồng ý Google UMP hay khởi tạo Google Mobile Ads. Khi trạng thái tuổi vẫn là <code>UNKNOWN</code>, Cubixora <strong>không</strong> chạy cập nhật/biểu mẫu đồng ý UMP, <strong>không</strong> gọi <code>MobileAds.initialize()</code> và <strong>không</strong> gửi bất kỳ yêu cầu quảng cáo nào.</p>
+        <p>Cubixora <strong>không</strong> đặt <code>setTagForUnderAgeOfConsent(false)</code> làm cấu hình áp dụng chung cho mọi người dùng. Chỉ sau khi hoàn tất Age Gate, Cubixora mới áp dụng <code>RequestConfiguration</code> theo đúng nhóm tuổi cho Google Mobile Ads và gọi <strong>Google User Messaging Platform (UMP) SDK</strong> với giá trị <code>setTagForUnderAgeOfConsent(...)</code> tương ứng từng nhóm (<code>true</code> cho <code>CHILD</code> &lt;13 tuổi và <code>UNDER_AGE_OF_CONSENT</code> 13–15 tuổi; chỉ <code>false</code> cho <code>ADULT</code> từ 16 tuổi trở lên). Việc gọi <code>MobileAds.initialize()</code> và mọi yêu cầu quảng cáo Biểu ngữ, Xen kẽ, Có thưởng luôn bị kiểm soát bởi cả hai điều kiện: đã hoàn tất Age Gate (<code>canInitializeAds == true</code>) và trạng thái <code>canRequestAds() == true</code> từ UMP.</p>
+
+        <h3>6.2 Khu vực Kinh tế Châu Âu (EEA), Vương quốc Anh (UK) và Thụy Sĩ (GDPR)</h3>
+        <p>Đối với người dùng đủ điều kiện từ 16 tuổi trở lên tại <strong>EEA, Vương quốc Anh hoặc Thụy Sĩ</strong>, Cubixora sử dụng Google UMP để hiển thị thông báo đồng ý tuân thủ GDPR (theo cấu hình trong Google AdMob Privacy &amp; Messaging) để người dùng có thể chọn đồng ý quảng cáo cá nhân hóa, quản lý tùy chọn nhà cung cấp và mục đích xử lý, hoặc từ chối đồng ý trước khi quảng cáo được yêu cầu. Đối với người dùng dưới 16 tuổi tại các khu vực này, Cubixora đặt UMP <code>setTagForUnderAgeOfConsent(true)</code> và chỉ yêu cầu quảng cáo không cá nhân hóa hạng <code>G</code>.</p>
+        <p>Trong phạm vi áp dụng theo GDPR / UK GDPR / Swiss FADP, cơ sở pháp lý cho việc xử lý dữ liệu của Google và các đối tác quảng cáo bao gồm <strong>sự đồng ý</strong> (ví dụ: cho quảng cáo cá nhân hóa và truy cập mã định danh thiết bị khi được phép đối với người trưởng thành) và, khi được pháp luật hiện hành cùng thông báo đối tác cho phép, <strong>lợi ích hợp pháp</strong> (ví dụ: cho phòng chống gian lận và bảo mật). Người dùng đủ điều kiện có quyền rút lại hoặc thay đổi sự đồng ý bất cứ lúc nào mà không ảnh hưởng đến tính hợp pháp của việc xử lý trước thời điểm rút lại.</p>
+
+        <h3>6.3 Luật Quyền Riêng Tư Cấp Bang Hoa Kỳ (CCPA/CPRA và Các Bang Áp dụng)</h3>
+        <p>Đối với người dùng đủ điều kiện cư trú tại một bang Hoa Kỳ có luật quyền riêng tư người tiêu dùng hiện hành (như California theo CCPA/CPRA, Virginia, Colorado, Connecticut, Utah hoặc các bang Hoa Kỳ có quy định khác được cấu hình qua Google AdMob Privacy &amp; Messaging), Cubixora sử dụng Google UMP để hiển thị thông báo quyền riêng tư cấp bang tương ứng và tùy chọn từ chối (opt-out) đối với việc "bán" ("sale") hoặc "chia sẻ" ("sharing") thông tin cá nhân cho quảng cáo mục tiêu / hành vi liên ngữ cảnh của các đối tác quảng cáo bên thứ ba.</p>
+        <p>Người dùng có thể thực hiện quyền từ chối (opt-out) hoặc cập nhật lựa chọn quyền riêng tư cấp bang Hoa Kỳ bất cứ lúc nào thông qua mục <strong>Tùy chọn quyền riêng tư (Privacy Options)</strong> trong ứng dụng (khi khả dụng tại khu vực của bạn) và thông qua cài đặt Advertising ID trên thiết bị Android. Cubixora không phân biệt đối xử với người dùng từ chối quảng cáo cá nhân hóa hoặc từ chối quảng cáo mục tiêu; toàn bộ tính năng giải khối cốt lõi vẫn sử dụng được bình thường.</p>
+      </section>
+
+      <section id="quyen-cua-ban">
+        <h2>7. Quyền Riêng Tư của Bạn và Cách Quản lý Lựa chọn</h2>
+        <p>Tùy theo khu vực pháp lý nơi bạn sinh sống, bạn (hoặc phụ huynh/người giám hộ thay mặt cho trẻ em) có thể có quyền truy cập, chỉnh sửa, xóa, hạn chế hoặc phản đối việc xử lý dữ liệu cá nhân, quyền rút lại sự đồng ý, quyền từ chối quảng cáo mục tiêu / việc "bán" hoặc "chia sẻ" dữ liệu, và quyền khiếu nại lên cơ quan bảo vệ dữ liệu tại địa phương.</p>
+        <p>Bạn có thể trực tiếp kiểm soát cài đặt quyền riêng tư của mình bất cứ lúc nào:</p>
+        <ol>
+          <li><strong>Tùy chọn Quyền riêng tư trong Ứng dụng (UMP):</strong> Tại các khu vực có quy định yêu cầu tùy chọn quyền riêng tư (như EEA, UK, Thụy Sĩ và các bang Hoa Kỳ áp dụng), hãy mở <strong>Cài đặt (Settings)</strong> trong Cubixora và chạm vào <strong>Tùy chọn quyền riêng tư (Privacy Options)</strong> để xem lại, thay đổi hoặc rút lại lựa chọn đồng ý/từ chối bất cứ lúc nào.</li>
+          <li><strong>Đặt lại hoặc Xóa Android Advertising ID:</strong> Mở <code>Cài đặt Android → Google → Quảng cáo</code> (hoặc <code>Cài đặt → Quyền riêng tư → Quảng cáo</code>, tùy dòng máy) để đặt lại Advertising ID, tắt cá nhân hóa quảng cáo hoặc xóa Advertising ID của bạn.</li>
+          <li><strong>Thu hồi Quyền Camera:</strong> Mở <code>Cài đặt Android → Ứng dụng → Cubixora → Quyền → Máy ảnh (Camera)</code> và chọn <strong>Không cho phép (Don't allow)</strong>.</li>
+          <li><strong>Xóa Dữ liệu Ứng dụng Cục bộ &amp; Đặt lại Nhóm Tuổi:</strong> Mở <code>Cài đặt Android → Ứng dụng → Cubixora → Bộ nhớ → Xóa bộ nhớ / Xóa dữ liệu</code>, hoặc gỡ cài đặt Cubixora khỏi thiết bị. Thao tác này sẽ xóa toàn bộ các tệp <code>SharedPreferences</code> cục bộ (bao gồm <code>AgeTier</code> cục bộ) và tệp lưu trạng thái consent UMP cục bộ trên thiết bị của bạn.</li>
+          <li><strong>Yêu cầu Hỗ trợ &amp; Xóa Dữ liệu Trực tiếp:</strong> Nếu bạn đã liên hệ với chúng tôi qua email và muốn xem lại hoặc xóa nội dung trao đổi email của mình, vui lòng liên hệ <a href="mailto:nampv7508@gmail.com">nampv7508@gmail.com</a>.</li>
+        </ol>
+      </section>
+
+      <section id="luu-giu-du-lieu">
+        <h2>8. Thời gian Lưu giữ Dữ liệu</h2>
+        <ul>
+          <li><strong>Khung hình xem trước Camera:</strong> Chỉ được xử lý tạm thời trong bộ nhớ thiết bị và được giải phóng (<code>recycle</code>) ngay lập tức; không bao giờ được Cubixora lưu giữ.</li>
+          <li><strong>Nhóm tuổi cục bộ, cài đặt ứng dụng và trạng thái chơi (<code>SharedPreferences</code>):</strong> Chỉ được lưu trên thiết bị của bạn cho đến khi bạn xóa dữ liệu ứng dụng Cubixora hoặc gỡ cài đặt Ứng dụng. Số tuổi chính xác và ngày sinh không bao giờ được lưu trữ.</li>
+          <li><strong>Trạng thái mở khóa Tự xoay (Auto-Play):</strong> Chỉ giữ trong bộ nhớ RAM tạm thời trong suốt một phiên giải đang hoạt động và tự động bị xóa khi phiên giải kết thúc hoặc khi đóng Ứng dụng.</li>
+          <li><strong>Dữ liệu của Google Mobile Ads &amp; Google UMP SDK:</strong> Được Google và các đối tác quảng cáo của Google lưu giữ theo lịch lưu giữ và chính sách quyền riêng tư tương ứng của họ.</li>
+          <li><strong>Email hỗ trợ:</strong> Nếu bạn gửi email cho chúng tôi tại <a href="mailto:nampv7508@gmail.com">nampv7508@gmail.com</a>, chúng tôi chỉ lưu giữ thư của bạn trong khoảng thời gian hợp lý cần thiết để giải quyết yêu cầu hoặc tuân thủ nghĩa vụ pháp lý, và sẽ xóa khi có yêu cầu đã được xác minh.</li>
+        </ul>
+      </section>
+
+      <section id="tre-em">
+        <h2>9. Quyền Riêng Tư của Trẻ em &amp; Thông tin Dành cho Phụ huynh</h2>
+        <p>Cubixora là ứng dụng giải đố theo chính sách <strong>Mọi lứa tuổi / Everyone (3+) / Mixed Audience</strong> (đối tượng hỗn hợp), phù hợp với trẻ em, thanh thiếu niên và người lớn. Chúng tôi cấu hình Cubixora nhằm tuân thủ <strong>Chính sách Gia đình của Google Play (Google Play Families Policy)</strong>, đạo luật <strong>COPPA</strong> của Hoa Kỳ và các quy định bảo vệ độ tuổi đồng ý số của trẻ em tại Châu Âu (<strong>GDPR-K</strong>).</p>
+
+        <h3>9.1 Màn hình Độ tuổi Trung lập (Neutral Age Screen / Age Gate)</h3>
+        <ul>
+          <li><strong>Hiển thị Trước Mọi Luồng Đồng ý UMP, Khởi tạo AdMob và Yêu cầu Quảng cáo:</strong> Ở lần mở ứng dụng đầu tiên (hoặc sau khi xóa dữ liệu ứng dụng), trạng thái tuổi khởi đầu là <code>UNKNOWN</code>. Cho đến khi người dùng hoàn tất Màn hình Độ tuổi Trung lập, Cubixora <strong>không</strong> chạy cập nhật/biểu mẫu đồng ý Google UMP, <strong>không</strong> khởi tạo Google Mobile Ads và <strong>không</strong> gửi bất kỳ yêu cầu quảng cáo nào.</li>
+          <li><strong>Thiết kế Trung lập, Không Dẫn dắt:</strong> Màn hình Độ tuổi Trung lập hiển thị ô nhập số tuổi để trống (chấp nhận số nguyên hợp lệ từ <code>1</code> đến <code>120</code>), không chọn sẵn độ tuổi mặc định và không có nội dung gợi ý hay dẫn dắt người dùng chọn nhóm tuổi cụ thể.</li>
+          <li><strong>Chỉ Lưu trữ Tối thiểu Cục bộ:</strong> Ngay khi xác nhận, Cubixora phân loại cục bộ độ tuổi vừa nhập thành một trong ba nhóm tuổi tổng quát đã hoàn tất (<code>AgeTier</code>: <code>CHILD</code> [&lt;13], <code>UNDER_AGE_OF_CONSENT</code> [13–15], hoặc <code>ADULT</code> [16+]) và chỉ lưu khóa không định danh <code>age_gate_tier</code> trong tệp <code>SharedPreferences</code> riêng tư trên thiết bị (<code>cubixora_age_gate_prefs</code>, đã loại trừ khỏi sao lưu đám mây và chuyển dữ liệu giữa thiết bị). Cubixora lập tức hủy giá trị số tuổi vừa nhập, <strong>không</strong> lưu số tuổi chính xác hay ngày sinh và <strong>không</strong> gửi dữ liệu tuổi tới máy chủ của nhà phát triển.</li>
+        </ul>
+
+        <h3>9.2 Các Biện pháp Bảo vệ Quảng cáo &amp; UMP Theo 4 Trạng thái Tuổi</h3>
+        <div class="table-wrap" role="region" aria-label="Các biện pháp bảo vệ quảng cáo và UMP theo 4 trạng thái tuổi">
+          <table>
+            <thead>
+              <tr>
+                <th>Trạng thái tuổi (<code>AgeTier</code>)</th>
+                <th>Khởi tạo UMP &amp; AdMob / Yêu cầu quảng cáo</th>
+                <th>AdMob <code>TFCD</code> &amp; <code>TFUA</code></th>
+                <th>Thẻ UMP <code>setTagForUnderAgeOfConsent</code></th>
+                <th>Mức nội dung quảng cáo &amp; Cá nhân hóa</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong><code>UNKNOWN</code></strong><br>(Chưa hoàn tất Age Gate)</td>
+                <td><strong>Bị chặn</strong> (<code>canInitializeAds = false</code>): <strong>không</strong> chạy cập nhật/biểu mẫu UMP, <strong>không</strong> khởi tạo AdMob và <strong>không</strong> gửi yêu cầu quảng cáo cho đến khi hoàn tất Age Gate.</td>
+                <td>Mặc định đóng an toàn (fail-closed):<br><code>TFCD = TRUE</code><br><code>TFUA = UNSPECIFIED</code></td>
+                <td>Mặc định đóng an toàn: <code>true</code><br>(Không gọi luồng consent UMP khi ở trạng thái <code>UNKNOWN</code>)</td>
+                <td><code>G</code> (<code>MAX_AD_CONTENT_RATING_G</code>)<br>Cá nhân hóa: <code>DISABLED</code><br>(Không gửi yêu cầu quảng cáo)</td>
+              </tr>
+              <tr>
+                <td><strong><code>CHILD</code></strong><br>(&lt;13 tuổi / 1–12 tuổi)</td>
+                <td>Chỉ cho phép sau khi hoàn tất Age Gate và UMP xác nhận <code>canRequestAds() == true</code>.</td>
+                <td><code>TFCD = TRUE</code><br><code>TFUA = UNSPECIFIED</code></td>
+                <td><code>setTagForUnderAgeOfConsent(true)</code></td>
+                <td><code>G</code> (<code>MAX_AD_CONTENT_RATING_G</code>)<br>Cá nhân hóa: <code>DISABLED</code><br>(Chỉ quảng cáo hạng G, không cá nhân hóa)</td>
+              </tr>
+              <tr>
+                <td><strong><code>UNDER_AGE_OF_CONSENT</code></strong><br>(13–15 tuổi)</td>
+                <td>Chỉ cho phép sau khi hoàn tất Age Gate và UMP xác nhận <code>canRequestAds() == true</code>.</td>
+                <td><code>TFCD = FALSE</code><br><code>TFUA = TRUE</code></td>
+                <td><code>setTagForUnderAgeOfConsent(true)</code></td>
+                <td><code>G</code> (<code>MAX_AD_CONTENT_RATING_G</code>)<br>Cá nhân hóa: <code>DISABLED</code><br>(Chỉ quảng cáo hạng G, không cá nhân hóa)</td>
+              </tr>
+              <tr>
+                <td><strong><code>ADULT</code></strong><br>(16+ tuổi / 16–120 tuổi)</td>
+                <td>Chỉ cho phép sau khi hoàn tất Age Gate và UMP xác nhận <code>canRequestAds() == true</code>.</td>
+                <td><code>TFCD = FALSE</code><br><code>TFUA = FALSE</code></td>
+                <td><code>setTagForUnderAgeOfConsent(false)</code><br>(Chỉ áp dụng cho nhóm <code>ADULT</code> 16+; áp dụng quy trình consent GDPR / Bang Hoa Kỳ theo khu vực)</td>
+                <td><code>G</code> (<code>MAX_AD_CONTENT_RATING_G</code>)<br>Cá nhân hóa: <code>DEFAULT</code><br>(Phụ thuộc lựa chọn consent UMP; nội dung quảng cáo vẫn khóa trần mức <code>G</code> cho hạng Everyone / 3+)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="note-box">
+          <p><strong>Cam kết Tuân thủ Chính:</strong> Cubixora không bao giờ đặt đồng thời <code>TFCD = TRUE</code> và <code>TFUA = TRUE</code>, không đặt <code>setTagForUnderAgeOfConsent(false)</code> làm cấu hình chung cho mọi người dùng, chặn toàn bộ cập nhật consent UMP, khởi tạo AdMob và mọi yêu cầu quảng cáo khi ở trạng thái <code>UNKNOWN</code>, đồng thời áp dụng giới hạn <code>MAX_AD_CONTENT_RATING_G</code> cho mọi trạng thái tuổi.</p>
+        </div>
+
+        <h3>9.3 Không Thu thập Trực tiếp Thông tin Cá nhân của Trẻ em</h3>
+        <p>Cubixora không có tài khoản người dùng, không có tính năng mạng xã hội/trò chuyện, không yêu cầu quyền vị trí và không vận hành máy chủ backend của nhà phát triển. Chúng tôi không cố ý thu thập trực tiếp thông tin cá nhân từ trẻ em dưới 13 tuổi (hoặc dưới độ tuổi đồng ý số hiện hành). Mọi quảng cáo hiển thị cho trẻ em đều được phân phối qua Google Mobile Ads SDK (SDK tự chứng nhận Google Play Families) với cấu hình xử lý dành cho trẻ em / dưới độ tuổi đồng ý, không cá nhân hóa và giới hạn nội dung nghiêm ngặt ở mức <code>G</code>.</p>
+
+        <h3>9.4 Quyền và Công cụ Kiểm soát Dành cho Phụ huynh và Người giám hộ</h3>
+        <p>Phụ huynh và người giám hộ hợp pháp có quyền xem xét, kiểm soát và bảo vệ trải nghiệm của trẻ khi sử dụng Cubixora:</p>
+        <ul>
+          <li><strong>Đặt lại Nhóm Tuổi hoặc Xóa Dữ liệu Cục bộ:</strong> Xóa dữ liệu lưu trữ của Cubixora tại <code>Cài đặt Android → Ứng dụng → Cubixora → Bộ nhớ → Xóa bộ nhớ / Xóa dữ liệu</code> (hoặc gỡ cài đặt rồi cài đặt lại Ứng dụng). Thao tác này xóa ngay toàn bộ dữ liệu cục bộ và hiển thị lại Màn hình Độ tuổi Trung lập ở lần mở tiếp theo.</li>
+          <li><strong>Kiểm soát Quyền Camera:</strong> Từ chối hoặc thu hồi quyền <code>CAMERA</code> trong Cài đặt Android bất cứ lúc nào; trẻ vẫn sử dụng được đầy đủ mọi tính năng giải khối thủ công mà không cần camera.</li>
+          <li><strong>Kiểm soát ở Cấp Thiết bị:</strong> Sử dụng cài đặt thiết bị Android (như đặt lại/xóa Advertising ID) và công cụ kiểm soát của phụ huynh trên nền tảng (như Google Family Link) để giám sát việc sử dụng thiết bị.</li>
+          <li><strong>Liên hệ Về Thông tin của Trẻ em:</strong> Nếu bạn là phụ huynh hoặc người giám hộ và có câu hỏi về Quyền Riêng Tư của Trẻ em, hoặc tin rằng trẻ đã gửi thông tin cá nhân cho chúng tôi (ví dụ qua email), vui lòng liên hệ <a href="mailto:nampv7508@gmail.com">nampv7508@gmail.com</a> để chúng tôi kịp thời kiểm tra và xóa mọi nội dung trao đổi liên quan.</li>
+        </ul>
+      </section>
+
+      <section id="chuyen-du-lieu-quoc-te">
+        <h2>10. Chuyển Dữ liệu Quốc tế</h2>
+        <p>Cubixora không vận hành máy chủ của nhà phát triển. Tuy nhiên, Google và các đối tác quảng cáo của Google (thông qua Google Mobile Ads SDK và Google UMP SDK) có thể xử lý và chuyển dữ liệu trên các máy chủ đặt ngoài quốc gia cư trú của bạn, bao gồm Hoa Kỳ và các khu vực pháp lý khác nơi luật bảo vệ dữ liệu có thể khác với quốc gia của bạn. Khi pháp luật yêu cầu, Google áp dụng các cơ chế chuyển dữ liệu được phê duyệt như mô tả trong Chính sách Quyền riêng tư của Google.</p>
+      </section>
+
+      <section id="bao-mat">
+        <h2>11. Bảo mật</h2>
+        <p>Chúng tôi thiết kế Cubixora nhằm giảm thiểu mức độ phơi nhiễm dữ liệu: quá trình giải khối và nhận diện màu camera chạy cục bộ trên thiết bị của bạn, tùy chọn ứng dụng và nhóm tuổi tổng quát được lưu trong bộ nhớ riêng tư của ứng dụng với sao lưu đám mây và chuyển dữ liệu giữa thiết bị đã bị tắt, báo cáo chỉ số WebView được tắt ở nơi được hỗ trợ và các yêu cầu mạng của SDK bên thứ ba sử dụng kết nối mã hóa HTTPS/TLS. Tuy vậy, không có phương thức lưu trữ điện tử hoặc truyền tải dữ liệu nào qua internet là an toàn tuyệt đối 100%.</p>
+      </section>
+
+      <section id="thay-doi-lien-he">
+        <h2>12. Thay đổi Chính Sách Quyền Riêng Tư này &amp; Thông tin Liên hệ</h2>
+        <p>Chúng tôi có thể cập nhật Chính Sách Quyền Riêng Tư này theo thời gian để phản ánh các thay đổi của Ứng dụng, các SDK tích hợp hoặc yêu cầu pháp lý hiện hành. Khi có cập nhật, chúng tôi sẽ đăng bản Chính Sách Quyền Riêng Tư sửa đổi tại URL Chính Sách Quyền Riêng Tư được lưu trữ công khai và cập nhật <strong>"Ngày cập nhật"</strong> ở đầu trang này.</p>
+        <p>Nếu bạn có bất kỳ câu hỏi, quan ngại, thắc mắc của phụ huynh hoặc yêu cầu nào liên quan đến quyền riêng tư đối với Cubixora hoặc Chính Sách Quyền Riêng Tư này, vui lòng liên hệ với chúng tôi:</p>
+        <div class="contact-box">
+          <ul>
+            <li><strong>Ứng dụng:</strong> Cubixora (<code>com.cubixora.puzzlesolver</code>)</li>
+            <li><strong>Email:</strong> <a href="mailto:nampv7508@gmail.com">nampv7508@gmail.com</a></li>
+          </ul>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    <p>Cubixora (<code>com.cubixora.puzzlesolver</code>) · <a href="privacy-policy-en.html" hreflang="en">View English Version</a> · <a href="mailto:nampv7508@gmail.com">nampv7508@gmail.com</a></p>
+  </footer>
+</body>
+</html>

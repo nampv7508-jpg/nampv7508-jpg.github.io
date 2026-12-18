@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Privacy Policy for Cubixora</title>
-  <meta name="description" content="Official Privacy Policy for Cubixora (com.cubixora.puzzlesolver), an Android 3x3 puzzle cube solver.">
+  <meta name="description" content="Official Privacy Policy and Children's Privacy disclosure for Cubixora (com.cubixora.puzzlesolver), an All Ages 3x3 puzzle cube solver for Android.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://nampv7508-jpg.github.io/cubixora/privacy-policy-en.html">
   <link rel="alternate" hreflang="en" href="https://nampv7508-jpg.github.io/cubixora/privacy-policy-en.html">
@@ -235,6 +235,40 @@
       color: var(--accent-hover);
     }
 
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin: 14px 0 16px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 560px;
+      font-size: 0.9rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background-color: var(--surface-muted);
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .note-box,
     .contact-box {
       margin-top: 14px;
       padding: 14px 18px;
@@ -324,6 +358,7 @@
       <div class="meta-grid" aria-label="Document information">
         <div class="meta-item"><strong>Application Name:</strong> Cubixora</div>
         <div class="meta-item"><strong>Android Package Name:</strong> <code>com.cubixora.puzzlesolver</code></div>
+        <div class="meta-item"><strong>Target Audience:</strong> All Ages (Everyone / 3+, Mixed Audience)</div>
         <div class="meta-item"><strong>Contact Email:</strong> <a href="mailto:nampv7508@gmail.com">nampv7508@gmail.com</a></div>
         <div class="meta-item"><strong>Effective Date:</strong> December 17, 2026</div>
         <div class="meta-item"><strong>Last Updated:</strong> December 17, 2026</div>
@@ -332,14 +367,14 @@
       <section id="introduction">
         <h2>1. Introduction</h2>
         <p>This Privacy Policy describes how <strong>Cubixora</strong> ("we", "us", "our", or the "App") handles information when you use the Cubixora Android mobile application (<code>com.cubixora.puzzlesolver</code>).</p>
-        <p>Cubixora is a 3x3 puzzle cube solver featuring optional on-device camera color scanning, interactive 3D editing, and step-by-step solving guidance. By installing or using Cubixora, you acknowledge the data practices described in this Privacy Policy.</p>
-        <p>We do <strong>not</strong> claim that no data is processed or shared when you use Cubixora. While the Cubixora developer does not operate backend servers or require user accounts, the App integrates third-party Google SDKs (<strong>Google Mobile Ads SDK</strong> and <strong>Google User Messaging Platform SDK</strong>) that may collect, process, and share certain device, advertising, diagnostic, and consent-related data as detailed below.</p>
+        <p>Cubixora is an <strong>All Ages (Everyone / 3+)</strong> 3x3 puzzle cube solver suitable for general audiences, including children and families, featuring optional on-device camera color scanning, interactive 3D editing, and step-by-step solving guidance. By installing or using Cubixora, you acknowledge the data practices described in this Privacy Policy.</p>
+        <p>We do <strong>not</strong> claim that no data is collected, processed, or shared when you use Cubixora. While the Cubixora developer does not operate backend servers or require user accounts, the App integrates third-party Google SDKs (<strong>Google Mobile Ads SDK</strong> and <strong>Google User Messaging Platform SDK</strong>) that may collect, process, and share certain device, advertising, diagnostic, and consent-related data subject to age-group protections, user consent choices, and Google's policies as detailed below.</p>
       </section>
 
       <section id="no-accounts">
         <h2>2. No User Accounts and No Developer Backend</h2>
-        <p>Cubixora does <strong>not</strong> offer user registration, login, cloud profiles, or user accounts, and we do <strong>not</strong> require you to submit personal identifiers such as your name, postal address, or phone number to use the App. Cubixora does not operate developer-owned backend servers to receive or store your gameplay data.</p>
-        <p>The only personal information we may receive directly from you is information you voluntarily send to us if you contact us by email for support (<a href="mailto:nampv7508@gmail.com">nampv7508@gmail.com</a>).</p>
+        <p>Cubixora does <strong>not</strong> offer user registration, login, cloud profiles, chat/social features, or user accounts, and we do <strong>not</strong> require you to submit personal identifiers such as your name, date of birth, postal address, or phone number to use the App. Cubixora does not operate developer-owned backend servers to receive or store your gameplay or age-screen data.</p>
+        <p>The only personal information we may receive directly from you is information you voluntarily send to us if you contact us by email for support or privacy inquiries (<a href="mailto:nampv7508@gmail.com">nampv7508@gmail.com</a>).</p>
       </section>
 
       <section id="local-processing">
@@ -354,22 +389,23 @@
           <li>If you deny or revoke <code>CAMERA</code> permission, all manual color input modes (3D, Face-by-Face, and Flat Net) remain fully available.</li>
         </ul>
 
-        <h3>3.2 On-Device App Settings and Gameplay State (<code>SharedPreferences</code>)</h3>
-        <p>To provide app functionality locally on your device, Cubixora stores non-personal app preferences and gameplay state in Android private <code>SharedPreferences</code> files (<code>MODE_PRIVATE</code>):</p>
+        <h3>3.2 On-Device App Settings, Age Tier, and Gameplay State (<code>SharedPreferences</code>)</h3>
+        <p>To provide app functionality and enforce age-appropriate advertising locally on your device, Cubixora stores non-identifying app preferences and gameplay state in Android private <code>SharedPreferences</code> files (<code>MODE_PRIVATE</code>):</p>
         <ul>
+          <li><strong>Local Age Group Tier (<code>cubixora_age_gate_prefs</code>):</strong> Stores only a coarse age classification key (<code>age_gate_tier</code>: <code>child</code>, <code>under_age_of_consent</code>, or <code>adult</code>) derived from the Neutral Age Screen. Cubixora does <strong>not</strong> store your exact age or date of birth and does not transmit your age input to developer servers.</li>
           <li><strong>Display Language (<code>rubik_prefs</code>):</strong> Your selected in-app language code (<code>lang_code</code>).</li>
-          <li><strong>Gameplay, Skin, and Ad Quota State (<code>rubik_monetization_prefs</code>):</strong>
+          <li><strong>Gameplay, Visual Theme, and Ad Quota State (<code>rubik_monetization_prefs</code>):</strong>
             <ul>
               <li>Daily free Camera Scanner allowance and calendar date key used for daily resets.</li>
-              <li>Selected 3D cube visual skin, rewarded-ad unlock progress counter, and 24-hour skin trial expiration timestamps.</li>
+              <li>Selected 3D cube visual style, rewarded-ad unlock progress counter, and 24-hour trial expiration timestamps.</li>
               <li>Local solve count and timestamps used solely to enforce Interstitial and Rewarded ad frequency caps and cooldown periods.</li>
             </ul>
           </li>
         </ul>
-        <p><strong>Volatile Memory Only:</strong> Auto-Play unlock status granted after watching a Rewarded Ad is kept only in temporary device memory (RAM) for the single active solve session and is not written to persistent storage.</p>
+        <p><strong>Volatile Memory Only:</strong> Auto-Play unlock status granted after watching an optional Rewarded Ad is kept only in temporary device memory (RAM) for the single active solve session and is not written to persistent storage.</p>
 
         <h3>3.3 Consent Preference Storage (Google UMP)</h3>
-        <p>When you make or update privacy consent choices through Google's consent dialogs, the <strong>Google User Messaging Platform (UMP) SDK</strong> stores your consent status and standardized consent strings locally on your device so your preferences are respected across app launches.</p>
+        <p>When consent or privacy notices apply and you make or update choices through Google's consent dialogs, the <strong>Google User Messaging Platform (UMP) SDK</strong> stores your consent status and standardized consent strings locally on your device so your preferences are respected across app launches.</p>
       </section>
 
       <section id="no-backup">
@@ -379,25 +415,33 @@
           <li><code>android:allowBackup="false"</code> in <code>AndroidManifest.xml</code>.</li>
           <li>Explicit exclusion of all app storage domains (<code>root</code>, <code>file</code>, <code>database</code>, <code>sharedpref</code>, and <code>external</code>) in <code>backup_rules.xml</code> (for Android 7.0–11 / API 24–30) and in both <code>&lt;cloud-backup&gt;</code> and <code>&lt;device-transfer&gt;</code> inside <code>data_extraction_rules.xml</code> (for Android 12+ / API 31+).</li>
         </ul>
-        <p>As a result, Cubixora does <strong>not</strong> back up or migrate your language selection, 3D cube skin selection, rewarded-ad skin unlock progress, or active 24-hour skin trials to cloud storage or to another device. These local states apply only to your current device; if you uninstall the App, clear app data, or switch devices, your local preferences and skin progress start over.</p>
+        <p>As a result, Cubixora does <strong>not</strong> back up or migrate your local age tier, language selection, visual preferences, or ad quota state to cloud storage or to another device. These local states apply only to your current device; if you uninstall the App, clear app data, or switch devices, your local state resets and the Neutral Age Screen is shown again on next launch.</p>
       </section>
 
       <section id="third-party-sdks">
         <h2>5. Third-Party Advertising and Consent SDKs (Google AdMob &amp; Google UMP)</h2>
-        <p>Cubixora displays <strong>Banner</strong>, frequency-capped <strong>Interstitial</strong>, and optional <strong>Rewarded Ads</strong> using the <strong>Google Mobile Ads SDK (<code>com.google.android.gms:play-services-ads</code>)</strong>, together with the <strong>Google User Messaging Platform (UMP) SDK (<code>com.google.android.ump:user-messaging-platform</code>)</strong> for consent management.</p>
+        <p>Cubixora displays <strong>Banner</strong>, frequency-capped <strong>Interstitial</strong>, and strictly optional <strong>Rewarded Ads</strong> using the <strong>Google Mobile Ads SDK (<code>com.google.android.gms:play-services-ads</code>)</strong>—a Google Play Families self-certified ads SDK—together with the <strong>Google User Messaging Platform (UMP) SDK (<code>com.google.android.ump:user-messaging-platform</code>)</strong> for consent and under-age signaling.</p>
 
-        <h3>5.1 Data That May Be Collected or Shared by Google SDKs</h3>
-        <p>Subject to your consent choices, regional privacy laws, and device settings, the Google Mobile Ads SDK and Google UMP SDK may automatically collect, process, and share certain information with Google and its advertising partners to serve personalized or non-personalized ads, measure ad performance, manage consent compliance, and prevent fraud and abuse. This may include:</p>
+        <h3>5.1 How Cubixora Handles Advertising Formats</h3>
         <ul>
-          <li><strong>Device and Other Identifiers:</strong> Android <strong>Advertising ID (<code>AD_ID</code>)</strong>, App Set ID, and Android Privacy Sandbox / AdServices signals (<code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code>), where supported by the operating system.</li>
+          <li><strong>Strict Maximum Ad Content Rating (<code>G</code> for All Users):</strong> Because Cubixora is an All Ages (<code>Everyone / 3+</code>) app, Cubixora configures Google Mobile Ads with a maximum ad content rating of <strong><code>G</code></strong> across <strong>all</strong> age groups (including users aged 16 and over).</li>
+          <li><strong>No Advertising Before Age Screening:</strong> While a user's age group is undetermined (<code>UNKNOWN</code>), Cubixora does <strong>not</strong> initialize Google UMP or Google Mobile Ads and blocks Banner, Interstitial, and Rewarded ad requests.</li>
+          <li><strong>Child &amp; Under-Age-of-Consent Protections:</strong> For users classified as children (under 13) or under the age of digital consent (ages 13–15), Cubixora applies child-directed or under-age-of-consent signals, disables publisher ad personalization, sets Google UMP <code>setTagForUnderAgeOfConsent(true)</code>, and restricts ad requests to G-rated, non-personalized advertising.</li>
+          <li><strong>Voluntary Rewarded Ads:</strong> Watching a Rewarded Ad is always optional and requires explicit user opt-in. Core manual cube entry and step-by-step 3D solving remain usable without watching Rewarded Ads.</li>
+        </ul>
+
+        <h3>5.2 Data That May Be Collected or Shared by Google SDKs</h3>
+        <p>Subject to age-group restrictions, your consent choices, regional privacy laws, and device settings, the Google Mobile Ads SDK and Google UMP SDK may automatically collect, process, and share certain information with Google and its advertising partners to deliver age-appropriate ads (non-personalized ads for children/under-age users, or personalized/non-personalized ads for eligible adult users based on consent), measure ad performance, manage regulatory compliance, and prevent fraud and abuse. Depending on age tier and consent, this may include:</p>
+        <ul>
+          <li><strong>Device and Other Identifiers:</strong> Android <strong>Advertising ID (<code>AD_ID</code>)</strong>, App Set ID, and Android Privacy Sandbox / AdServices signals (<code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code>), where supported by the operating system and permitted under applicable child/consent restrictions.</li>
           <li><strong>Approximate Location:</strong> Coarse or approximate geographic location inferred from your IP address (Cubixora does <strong>not</strong> request GPS or fine/coarse Android location permissions).</li>
           <li><strong>App Activity and Interactions:</strong> Ad impressions, ad clicks, ad video completion events, and basic app launch/interaction events.</li>
           <li><strong>App Info, Diagnostics, and Performance Data:</strong> SDK crash logs, ad-loading diagnostics, device model, operating system version, network status, and performance telemetry.</li>
-          <li><strong>Consent and Regulatory Signals:</strong> Consent status, region-based consent requirements, and standardized privacy strings (such as IAB TCF or US state privacy signals) processed by Google UMP.</li>
+          <li><strong>Consent and Regulatory Signals:</strong> Consent status, under-age-of-consent flags, region-based consent requirements, and standardized privacy strings (such as IAB TCF or US state privacy signals) processed by Google UMP.</li>
         </ul>
         <p>All network communications initiated by the Google Mobile Ads SDK and Google UMP SDK are encrypted in transit using HTTPS/TLS. Cubixora also sets <code>android.webkit.WebView.MetricsOptOut = true</code> to opt out of WebView metrics reporting where supported.</p>
 
-        <h3>5.2 Third-Party Privacy Documentation</h3>
+        <h3>5.3 Third-Party Privacy Documentation</h3>
         <p>Google's processing of data collected through these SDKs is governed by Google's own policies:</p>
         <ul>
           <li><strong>Google Privacy Policy:</strong> <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
@@ -409,28 +453,28 @@
       <section id="consent-gdpr-us">
         <h2>6. Consent Management, GDPR, and US State Privacy</h2>
 
-        <h3>6.1 Consent Before Advertising Initialization</h3>
-        <p>On app launch, Cubixora uses the <strong>Google User Messaging Platform (UMP) SDK</strong> to check whether consent or a privacy notice is required in your region before initializing the Google Mobile Ads SDK or requesting ads. Ad initialization and ad requests are gated behind UMP's <code>canRequestAds()</code> status.</p>
+        <h3>6.1 Neutral Age Screen and Consent Before Advertising Initialization</h3>
+        <p>On first launch, Cubixora presents its <strong>Neutral Age Screen</strong> strictly before initializing Google UMP or Google Mobile Ads. Only after the Neutral Age Screen is completed does Cubixora apply the corresponding age-group <code>RequestConfiguration</code> to Google Mobile Ads and run the <strong>Google User Messaging Platform (UMP) SDK</strong> with the matching <code>tagForUnderAgeOfConsent</code> setting. MobileAds initialization and all ad requests remain gated behind both Neutral Age Screen completion and UMP's <code>canRequestAds()</code> status.</p>
 
         <h3>6.2 European Economic Area (EEA), United Kingdom (UK), and Switzerland (GDPR)</h3>
-        <p>If you are located in the <strong>EEA, the UK, or Switzerland</strong>, Cubixora uses Google UMP to present a GDPR-compliant consent message (as configured in Google AdMob Privacy &amp; Messaging) so you can choose whether to consent to personalized advertising, manage your vendor and purpose preferences, or decline consent before ads are requested.</p>
-        <p>Where applicable under the GDPR / UK GDPR / Swiss FADP, legal bases for data processing by Google and its advertising partners include your <strong>consent</strong> (for example, for personalized ads and device identifier access) and, where permitted by applicable law and partner disclosures, <strong>legitimate interests</strong> (for example, for fraud prevention and security). You have the right to withdraw or modify your consent at any time without affecting the lawfulness of processing prior to withdrawal.</p>
+        <p>For eligible users aged 16 and over located in the <strong>EEA, the UK, or Switzerland</strong>, Cubixora uses Google UMP to present a GDPR-compliant consent message (as configured in Google AdMob Privacy &amp; Messaging) so users can choose whether to consent to personalized advertising, manage vendor and purpose preferences, or decline consent before ads are requested. For users under 16 in these regions, Cubixora sets UMP <code>setTagForUnderAgeOfConsent(true)</code> and requests only non-personalized, G-rated ads.</p>
+        <p>Where applicable under the GDPR / UK GDPR / Swiss FADP, legal bases for data processing by Google and its advertising partners include <strong>consent</strong> (for example, for personalized ads and device identifier access where permitted for adults) and, where permitted by applicable law and partner disclosures, <strong>legitimate interests</strong> (for example, for fraud prevention and security). Eligible users have the right to withdraw or modify consent at any time without affecting the lawfulness of processing prior to withdrawal.</p>
 
         <h3>6.3 United States State Privacy Laws (CCPA/CPRA and Applicable US States)</h3>
-        <p>If you reside in a US state with applicable consumer privacy laws (such as California under the CCPA/CPRA, Virginia, Colorado, Connecticut, Utah, or other regulated US states configured through Google AdMob Privacy &amp; Messaging), Cubixora uses Google UMP to present applicable state privacy notices and opt-out choices regarding the "sale" or "sharing" of personal information for cross-context behavioral / targeted advertising by third-party ad partners.</p>
-        <p>You may exercise your right to opt out or update your US state privacy choices at any time through the in-app <strong>Privacy Options</strong> control (when available in your region) and through your Android device's Advertising ID settings. Cubixora does not discriminate against users who decline personalized ads or opt out of targeted advertising; all core puzzle-solving features remain usable.</p>
+        <p>For eligible users residing in a US state with applicable consumer privacy laws (such as California under the CCPA/CPRA, Virginia, Colorado, Connecticut, Utah, or other regulated US states configured through Google AdMob Privacy &amp; Messaging), Cubixora uses Google UMP to present applicable state privacy notices and opt-out choices regarding the "sale" or "sharing" of personal information for cross-context behavioral / targeted advertising by third-party ad partners.</p>
+        <p>Users may exercise their right to opt out or update US state privacy choices at any time through the in-app <strong>Privacy Options</strong> control (when available in their region) and through their Android device's Advertising ID settings. Cubixora does not discriminate against users who decline personalized ads or opt out of targeted advertising; all core puzzle-solving features remain usable.</p>
       </section>
 
       <section id="your-rights">
         <h2>7. Your Privacy Rights and How to Manage Your Choices</h2>
-        <p>Depending on your jurisdiction, you may have rights to access, correct, delete, restrict, or object to the processing of your personal data, to withdraw consent, to opt out of targeted advertising / "sale" or "sharing" of data, and to lodge a complaint with your local data protection authority.</p>
+        <p>Depending on your jurisdiction, you (or a parent/guardian on behalf of a child) may have rights to access, correct, delete, restrict, or object to the processing of personal data, to withdraw consent, to opt out of targeted advertising / "sale" or "sharing" of data, and to lodge a complaint with a local data protection authority.</p>
         <p>You can control your privacy settings directly at any time:</p>
         <ol>
-          <li><strong>In-App Privacy Options (UMP):</strong> In regulated regions where privacy options are required (such as the EEA, UK, Switzerland, and applicable US states), open <strong>Settings</strong> inside Cubixora and tap <strong>Privacy Options</strong> to review, change, or withdraw your consent/opt-out choices at any time.</li>
+          <li><strong>In-App Privacy Options (UMP):</strong> In regulated regions where privacy options are required (such as the EEA, UK, Switzerland, and applicable US states), open <strong>Settings</strong> inside Cubixora and tap <strong>Privacy Options</strong> to review, change, or withdraw consent/opt-out choices at any time.</li>
           <li><strong>Reset or Delete Android Advertising ID:</strong> Open <code>Android Settings → Google → Ads</code> (or <code>Settings → Privacy → Ads</code>, depending on your device) to reset your Advertising ID, opt out of ad personalization, or delete your Advertising ID.</li>
           <li><strong>Revoke Camera Permission:</strong> Open <code>Android Settings → Apps → Cubixora → Permissions → Camera</code> and select <strong>Don't allow</strong>.</li>
-          <li><strong>Delete Local App Data:</strong> Open <code>Android Settings → Apps → Cubixora → Storage → Clear storage / Clear data</code>, or uninstall Cubixora from your device. This removes all local <code>SharedPreferences</code> and local UMP consent files stored on your device.</li>
-          <li><strong>Direct Support Inquiries:</strong> If you contacted us by email and want us to delete your email correspondence, contact us at <a href="mailto:nampv7508@gmail.com">nampv7508@gmail.com</a>.</li>
+          <li><strong>Delete Local App Data &amp; Reset Age Selection:</strong> Open <code>Android Settings → Apps → Cubixora → Storage → Clear storage / Clear data</code>, or uninstall Cubixora from your device. This removes all local <code>SharedPreferences</code> (including the local <code>AgeTier</code>) and local UMP consent files stored on your device.</li>
+          <li><strong>Direct Support &amp; Deletion Requests:</strong> If you contacted us by email and want us to review or delete your email correspondence, contact us at <a href="mailto:nampv7508@gmail.com">nampv7508@gmail.com</a>.</li>
         </ol>
       </section>
 
@@ -438,7 +482,7 @@
         <h2>8. Data Retention</h2>
         <ul>
           <li><strong>Camera preview frames:</strong> Processed transiently in device memory only and recycled immediately; never retained by Cubixora.</li>
-          <li><strong>Local app settings and gameplay state (<code>SharedPreferences</code>):</strong> Retained on your device only until you clear Cubixora's app data or uninstall the App.</li>
+          <li><strong>Local age tier, app settings, and gameplay state (<code>SharedPreferences</code>):</strong> Retained on your device only until you clear Cubixora's app data or uninstall the App. Exact age and date of birth are never stored.</li>
           <li><strong>Auto-Play unlock status:</strong> Held only in temporary RAM during a single active solve session and discarded automatically when the session ends or the App closes.</li>
           <li><strong>Google Mobile Ads &amp; UMP SDK data:</strong> Retained by Google and its advertising partners according to their respective retention schedules and privacy policies.</li>
           <li><strong>Support emails:</strong> If you email us at <a href="mailto:nampv7508@gmail.com">nampv7508@gmail.com</a>, we retain your message only as long as reasonably necessary to resolve your request or comply with legal obligations, and we delete it upon verified request.</li>
@@ -446,9 +490,72 @@
       </section>
 
       <section id="children">
-        <h2>9. Children's Privacy</h2>
-        <p>Cubixora is intended for general audiences (ages 13 and above, or above the applicable minimum age of digital consent in your country) and is <strong>not</strong> directed to children under 13 (or under the applicable age of digital consent under laws such as COPPA in the United States or GDPR in the EEA/UK). In its UMP configuration, Cubixora sets <code>setTagForUnderAgeOfConsent(false)</code>.</p>
-        <p>We do not knowingly collect personal information directly from children. If you are a parent or guardian and believe that a child has provided personal information to us (for example, via email), please contact us at <a href="mailto:nampv7508@gmail.com">nampv7508@gmail.com</a> so we can promptly delete it.</p>
+        <h2>9. Children's Privacy &amp; Information for Parents</h2>
+        <p>Cubixora is designed as an <strong>All Ages (Everyone / 3+)</strong> mixed-audience puzzle application that may be used by children, teenagers, and adults. We design Cubixora to align with the <strong>Google Play Families Policy</strong>, the US <strong>Children's Online Privacy Protection Act (COPPA)</strong>, and European children's digital consent protections (<strong>GDPR-K</strong>).</p>
+
+        <h3>9.1 Neutral Age Screen</h3>
+        <ul>
+          <li><strong>Displayed Before Any Ad or Consent SDK:</strong> On first launch (or after clearing app data), Cubixora displays a neutral age screen strictly <strong>before</strong> initializing Google UMP or Google Mobile Ads and before making any ad request.</li>
+          <li><strong>Neutral, Non-Leading Design:</strong> The age screen has no pre-selected age or default value and does not encourage users to select any particular age group.</li>
+          <li><strong>Minimal Local Storage Only:</strong> Cubixora converts the entered age immediately into a coarse local group (<code>AgeTier</code>: <code>child</code>, <code>under_age_of_consent</code>, or <code>adult</code>) stored only on the device in private <code>SharedPreferences</code> (excluded from cloud backup and device transfer). Cubixora does <strong>not</strong> store exact age, does <strong>not</strong> store date of birth, and does <strong>not</strong> transmit age input to developer servers.</li>
+        </ul>
+
+        <h3>9.2 Age-Based Advertising Protections</h3>
+        <div class="table-wrap" role="region" aria-label="Age-based advertising protections">
+          <table>
+            <thead>
+              <tr>
+                <th>Age Group</th>
+                <th>Local <code>AgeTier</code></th>
+                <th>Ad Initialization</th>
+                <th>Max Ad Content Rating</th>
+                <th>Child / Under-Age &amp; Personalization Protections</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Not yet completed</td>
+                <td><code>UNKNOWN</code></td>
+                <td>Blocked (No UMP / No AdMob / No Ads)</td>
+                <td><code>G</code> (fallback)</td>
+                <td>Fail-closed; defaults to child-directed treatment, personalization disabled, UMP under-age tag enabled.</td>
+              </tr>
+              <tr>
+                <td>Under 13 (1–12)</td>
+                <td><code>CHILD</code></td>
+                <td>Allowed after Age Screen &amp; UMP</td>
+                <td><code>G</code></td>
+                <td>Child-directed treatment enabled (<code>TFCD = TRUE</code>), publisher ad personalization disabled, UMP <code>tagForUnderAgeOfConsent = true</code> (non-personalized, G-rated ads only).</td>
+              </tr>
+              <tr>
+                <td>Ages 13–15</td>
+                <td><code>UNDER_AGE_OF_CONSENT</code></td>
+                <td>Allowed after Age Screen &amp; UMP</td>
+                <td><code>G</code></td>
+                <td>Under-age-of-consent treatment enabled (<code>TFUA = TRUE</code>), publisher ad personalization disabled, UMP <code>tagForUnderAgeOfConsent = true</code> (non-personalized, G-rated ads only).</td>
+              </tr>
+              <tr>
+                <td>Ages 16 and over</td>
+                <td><code>ADULT</code></td>
+                <td>Allowed after Age Screen &amp; UMP</td>
+                <td><code>G</code></td>
+                <td>Child/under-age tags set to <code>FALSE</code>; UMP <code>tagForUnderAgeOfConsent = false</code> (regional GDPR / US State consent applies), while ads remain capped at <code>G</code> for the Everyone / 3+ rating.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>9.3 No Direct Collection of Children's Personal Information</h3>
+        <p>Cubixora has no user accounts, no social/chat features, no location permissions, and no developer backend servers. We do not knowingly collect personal information directly from children under 13 (or under the applicable digital age of consent). Any advertising displayed to children is served exclusively through the Google Mobile Ads SDK (a Google Play Families self-certified ads SDK) configured with child-directed / under-age-of-consent treatment, non-personalized settings, and a strict <code>G</code> content ceiling.</p>
+
+        <h3>9.4 Rights and Controls for Parents and Guardians</h3>
+        <p>Parents and legal guardians have the right to review, control, and protect their child's experience in Cubixora:</p>
+        <ul>
+          <li><strong>Reset Age Group Selection or Erase Local Data:</strong> Clear Cubixora's app storage in <code>Android Settings → Apps → Cubixora → Storage → Clear storage / Clear data</code> (or uninstall and reinstall the App). This immediately erases all local preferences and displays the Neutral Age Screen again on the next launch.</li>
+          <li><strong>Control Camera Access:</strong> Deny or revoke <code>CAMERA</code> permission in Android Settings at any time; children can still use all manual puzzle-solving features without camera access.</li>
+          <li><strong>Device-Level Parental Controls:</strong> Use Android device settings (such as Advertising ID deletion/reset) and platform parental controls (such as Google Family Link) to supervise device usage.</li>
+          <li><strong>Contact Us Regarding a Child's Information:</strong> If you are a parent or guardian and have questions about our Children's Privacy practices, or believe that a child has sent personal information to us (for example, by email), please contact us at <a href="mailto:nampv7508@gmail.com">nampv7508@gmail.com</a> so we can promptly review and delete any such correspondence.</li>
+        </ul>
       </section>
 
       <section id="international-transfers">
@@ -458,13 +565,13 @@
 
       <section id="security">
         <h2>11. Security</h2>
-        <p>We design Cubixora to minimize data exposure: cube solving and camera color recognition run locally on your device, local app preferences are stored in private app storage with cloud backup and device-to-device transfer disabled, WebView metrics reporting is opted out where supported, and third-party SDK network requests use encrypted HTTPS/TLS connections. Nevertheless, no method of electronic storage or transmission over the internet is 100% secure.</p>
+        <p>We design Cubixora to minimize data exposure: cube solving and camera color recognition run locally on your device, local app preferences and coarse age tier are stored in private app storage with cloud backup and device-to-device transfer disabled, WebView metrics reporting is opted out where supported, and third-party SDK network requests use encrypted HTTPS/TLS connections. Nevertheless, no method of electronic storage or transmission over the internet is 100% secure.</p>
       </section>
 
       <section id="changes-contact">
         <h2>12. Changes to This Privacy Policy &amp; Contact Information</h2>
         <p>We may update this Privacy Policy from time to time to reflect changes in our App, integrated SDKs, or applicable legal requirements. When we make updates, we will post the revised Privacy Policy at our hosted Privacy Policy URL and update the <strong>"Last Updated"</strong> date at the top of this page.</p>
-        <p>If you have any questions, concerns, or privacy requests regarding Cubixora or this Privacy Policy, please contact us:</p>
+        <p>If you have any questions, concerns, parental inquiries, or privacy requests regarding Cubixora or this Privacy Policy, please contact us:</p>
         <div class="contact-box">
           <ul>
             <li><strong>Application:</strong> Cubixora (<code>com.cubixora.puzzlesolver</code>)</li>

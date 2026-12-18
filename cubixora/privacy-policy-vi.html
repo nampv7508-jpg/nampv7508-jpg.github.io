@@ -247,8 +247,8 @@
     table {
       width: 100%;
       border-collapse: collapse;
-      min-width: 560px;
-      font-size: 0.9rem;
+      min-width: 680px;
+      font-size: 0.875rem;
     }
 
     th, td {
@@ -361,7 +361,7 @@
         <div class="meta-item"><strong>Đối tượng người dùng:</strong> Mọi lứa tuổi (Everyone / 3+, Mixed Audience)</div>
         <div class="meta-item"><strong>Email liên hệ:</strong> <a href="mailto:nampv7508@gmail.com">nampv7508@gmail.com</a></div>
         <div class="meta-item"><strong>Ngày hiệu lực:</strong> 17/12/2026</div>
-        <div class="meta-item"><strong>Ngày cập nhật:</strong> 17/12/2026</div>
+        <div class="meta-item"><strong>Ngày cập nhật:</strong> 18/12/2026</div>
       </div>
 
       <section id="gioi-thieu">
@@ -424,9 +424,15 @@
 
         <h3>5.1 Cách Cubixora Xử lý Quảng cáo</h3>
         <ul>
-          <li><strong>Giới hạn Nội dung Quảng cáo Tối đa Mức <code>G</code> cho Mọi Nhóm Tuổi:</strong> Vì Cubixora là ứng dụng Mọi lứa tuổi (<code>Everyone / 3+</code>), Cubixora cấu hình Google Mobile Ads với mức xếp hạng nội dung quảng cáo tối đa là <strong><code>G</code></strong> cho <strong>tất cả</strong> các nhóm tuổi (kể cả người dùng từ 16 tuổi trở lên).</li>
-          <li><strong>Không Khởi tạo Quảng cáo Khi Chưa Xác định Tuổi:</strong> Khi nhóm tuổi của người dùng chưa được xác định (<code>UNKNOWN</code>), Cubixora <strong>không</strong> khởi tạo Google UMP hay Google Mobile Ads và chặn toàn bộ yêu cầu quảng cáo Biểu ngữ, Xen kẽ và Có thưởng.</li>
-          <li><strong>Bảo vệ Trẻ em và Người Dưới Độ tuổi Đồng ý:</strong> Đối với người dùng thuộc nhóm trẻ em (dưới 13 tuổi) hoặc dưới độ tuổi đồng ý số (13–15 tuổi), Cubixora áp dụng thẻ xử lý dành cho trẻ em hoặc dưới độ tuổi đồng ý, tắt cá nhân hóa quảng cáo từ phía nhà phát hành, thiết lập UMP <code>setTagForUnderAgeOfConsent(true)</code> và giới hạn quảng cáo ở mức nội dung <code>G</code>, không cá nhân hóa.</li>
+          <li><strong>Giới hạn Nội dung Quảng cáo Tối đa Mức <code>G</code> cho Mọi Nhóm Tuổi:</strong> Vì Cubixora là ứng dụng Mọi lứa tuổi (<code>Everyone / 3+</code>, Mixed Audience), Cubixora cấu hình Google Mobile Ads với <code>RequestConfiguration.MAX_AD_CONTENT_RATING_G</code> cho <strong>tất cả</strong> các trạng thái tuổi (<code>UNKNOWN</code>, <code>CHILD</code>, <code>UNDER_AGE_OF_CONSENT</code> và <code>ADULT</code> từ 16 tuổi trở lên).</li>
+          <li><strong>Không Khởi tạo UMP, AdMob hay Gửi Yêu cầu Quảng cáo Khi ở Trạng thái <code>UNKNOWN</code>:</strong> Trước khi người dùng hoàn tất Màn hình Độ tuổi Trung lập (Age Gate), trạng thái tuổi cục bộ là <code>UNKNOWN</code> (<code>canInitializeAds = false</code>). Trong trạng thái <code>UNKNOWN</code>, Cubixora <strong>không</strong> chạy luồng cập nhật/biểu mẫu đồng ý Google UMP, <strong>không</strong> khởi tạo Google Mobile Ads (<code>MobileAds.initialize</code>) và <strong>không</strong> gửi bất kỳ yêu cầu quảng cáo Biểu ngữ, Xen kẽ hay Có thưởng nào.</li>
+          <li><strong>Bảo vệ Theo Nhóm Tuổi (Trẻ em &amp; Dưới Độ tuổi Đồng ý):</strong> Sau khi hoàn tất Age Gate, Cubixora áp dụng chính xác các thẻ xử lý quảng cáo cho từng nhóm tuổi và không bao giờ đặt đồng thời <code>TFCD = TRUE</code> cùng <code>TFUA = TRUE</code>:
+            <ul>
+              <li><code>CHILD</code> (dưới 13 tuổi / 1–12 tuổi): <code>TFCD = TRUE</code>, <code>TFUA = UNSPECIFIED</code>, tắt cá nhân hóa quảng cáo nhà phát hành (<code>DISABLED</code>), Google UMP <code>setTagForUnderAgeOfConsent(true)</code> và <code>MaxAdContentRating = G</code>.</li>
+              <li><code>UNDER_AGE_OF_CONSENT</code> (13–15 tuổi): <code>TFCD = FALSE</code>, <code>TFUA = TRUE</code>, tắt cá nhân hóa quảng cáo nhà phát hành (<code>DISABLED</code>), Google UMP <code>setTagForUnderAgeOfConsent(true)</code> và <code>MaxAdContentRating = G</code>.</li>
+              <li><code>ADULT</code> (16+ tuổi): <code>TFCD = FALSE</code>, <code>TFUA = FALSE</code>, cá nhân hóa quảng cáo nhà phát hành ở chế độ <code>DEFAULT</code> (phụ thuộc lựa chọn đồng ý UMP theo khu vực), Google UMP <code>setTagForUnderAgeOfConsent(false)</code> và <code>MaxAdContentRating = G</code>.</li>
+            </ul>
+          </li>
           <li><strong>Quảng cáo Có thưởng (Rewarded) Hoàn toàn Tự nguyện:</strong> Việc xem quảng cáo Có thưởng luôn là tùy chọn do người dùng chủ động đồng ý. Toàn bộ tính năng nhập màu thủ công và hướng dẫn giải khối 3D từng bước vẫn sử dụng được bình thường mà không cần xem quảng cáo Có thưởng.</li>
         </ul>
 
@@ -454,7 +460,8 @@
         <h2>6. Quản lý Sự đồng ý (Consent), GDPR và Quyền Riêng Tư Cấp Bang Hoa Kỳ</h2>
 
         <h3>6.1 Màn hình Độ tuổi Trung lập và Xác nhận Đồng ý Trước khi Khởi tạo Quảng cáo</h3>
-        <p>Ở lần mở ứng dụng đầu tiên, Cubixora hiển thị <strong>Màn hình Độ tuổi Trung lập (Neutral Age Screen)</strong> trước hoàn toàn việc khởi tạo Google UMP hoặc Google Mobile Ads. Chỉ sau khi hoàn tất Màn hình Độ tuổi Trung lập, Cubixora mới áp dụng <code>RequestConfiguration</code> tương ứng cho Google Mobile Ads và gọi <strong>Google User Messaging Platform (UMP) SDK</strong> với giá trị <code>tagForUnderAgeOfConsent</code> phù hợp. Việc khởi tạo MobileAds và mọi yêu cầu quảng cáo luôn bị kiểm soát bởi cả hai điều kiện: đã hoàn tất Màn hình Độ tuổi Trung lập và trạng thái <code>canRequestAds()</code> của UMP là hợp lệ.</p>
+        <p>Ở lần mở ứng dụng đầu tiên (hoặc bất cứ khi nào trạng thái tuổi cục bộ là <code>UNKNOWN</code>), Cubixora hiển thị <strong>Màn hình Độ tuổi Trung lập (Age Gate)</strong> trước hoàn toàn việc khởi chạy luồng đồng ý Google UMP hay khởi tạo Google Mobile Ads. Khi trạng thái tuổi vẫn là <code>UNKNOWN</code>, Cubixora <strong>không</strong> chạy cập nhật/biểu mẫu đồng ý UMP, <strong>không</strong> gọi <code>MobileAds.initialize()</code> và <strong>không</strong> gửi bất kỳ yêu cầu quảng cáo nào.</p>
+        <p>Cubixora <strong>không</strong> đặt <code>setTagForUnderAgeOfConsent(false)</code> làm cấu hình áp dụng chung cho mọi người dùng. Chỉ sau khi hoàn tất Age Gate, Cubixora mới áp dụng <code>RequestConfiguration</code> theo đúng nhóm tuổi cho Google Mobile Ads và gọi <strong>Google User Messaging Platform (UMP) SDK</strong> với giá trị <code>setTagForUnderAgeOfConsent(...)</code> tương ứng từng nhóm (<code>true</code> cho <code>CHILD</code> &lt;13 tuổi và <code>UNDER_AGE_OF_CONSENT</code> 13–15 tuổi; chỉ <code>false</code> cho <code>ADULT</code> từ 16 tuổi trở lên). Việc gọi <code>MobileAds.initialize()</code> và mọi yêu cầu quảng cáo Biểu ngữ, Xen kẽ, Có thưởng luôn bị kiểm soát bởi cả hai điều kiện: đã hoàn tất Age Gate (<code>canInitializeAds == true</code>) và trạng thái <code>canRequestAds() == true</code> từ UMP.</p>
 
         <h3>6.2 Khu vực Kinh tế Châu Âu (EEA), Vương quốc Anh (UK) và Thụy Sĩ (GDPR)</h3>
         <p>Đối với người dùng đủ điều kiện từ 16 tuổi trở lên tại <strong>EEA, Vương quốc Anh hoặc Thụy Sĩ</strong>, Cubixora sử dụng Google UMP để hiển thị thông báo đồng ý tuân thủ GDPR (theo cấu hình trong Google AdMob Privacy &amp; Messaging) để người dùng có thể chọn đồng ý quảng cáo cá nhân hóa, quản lý tùy chọn nhà cung cấp và mục đích xử lý, hoặc từ chối đồng ý trước khi quảng cáo được yêu cầu. Đối với người dùng dưới 16 tuổi tại các khu vực này, Cubixora đặt UMP <code>setTagForUnderAgeOfConsent(true)</code> và chỉ yêu cầu quảng cáo không cá nhân hóa hạng <code>G</code>.</p>
@@ -491,58 +498,61 @@
 
       <section id="tre-em">
         <h2>9. Quyền Riêng Tư của Trẻ em &amp; Thông tin Dành cho Phụ huynh</h2>
-        <p>Cubixora được thiết kế là ứng dụng giải đố dành cho <strong>Mọi lứa tuổi (Everyone / 3+)</strong> (đối tượng hỗn hợp), có thể được sử dụng bởi trẻ em, thanh thiếu niên và người lớn. Chúng tôi thiết kế Cubixora nhằm tuân thủ <strong>Chính sách Gia đình của Google Play (Google Play Families Policy)</strong>, đạo luật <strong>COPPA</strong> của Hoa Kỳ và các quy định bảo vệ độ tuổi đồng ý số của trẻ em tại Châu Âu (<strong>GDPR-K</strong>).</p>
+        <p>Cubixora là ứng dụng giải đố theo chính sách <strong>Mọi lứa tuổi / Everyone (3+) / Mixed Audience</strong> (đối tượng hỗn hợp), phù hợp với trẻ em, thanh thiếu niên và người lớn. Chúng tôi cấu hình Cubixora nhằm tuân thủ <strong>Chính sách Gia đình của Google Play (Google Play Families Policy)</strong>, đạo luật <strong>COPPA</strong> của Hoa Kỳ và các quy định bảo vệ độ tuổi đồng ý số của trẻ em tại Châu Âu (<strong>GDPR-K</strong>).</p>
 
-        <h3>9.1 Màn hình Độ tuổi Trung lập (Neutral Age Screen)</h3>
+        <h3>9.1 Màn hình Độ tuổi Trung lập (Neutral Age Screen / Age Gate)</h3>
         <ul>
-          <li><strong>Hiển thị Trước Mọi SDK Quảng cáo hoặc Đồng ý:</strong> Ở lần mở ứng dụng đầu tiên (hoặc sau khi xóa dữ liệu ứng dụng), Cubixora hiển thị màn hình độ tuổi trung lập trước hoàn toàn việc khởi tạo Google UMP hoặc Google Mobile Ads và trước khi gửi bất kỳ yêu cầu quảng cáo nào.</li>
-          <li><strong>Thiết kế Trung lập, Không Dẫn dắt:</strong> Màn hình độ tuổi không chọn sẵn độ tuổi mặc định và không gợi ý hay khuyến khích người dùng chọn bất kỳ nhóm tuổi cụ thể nào.</li>
-          <li><strong>Chỉ Lưu trữ Tối thiểu Cục bộ:</strong> Cubixora chuyển đổi độ tuổi người dùng nhập thành nhóm tuổi tổng quát cục bộ (<code>AgeTier</code>: <code>child</code>, <code>under_age_of_consent</code> hoặc <code>adult</code>) và chỉ lưu trên thiết bị trong <code>SharedPreferences</code> riêng tư (đã tắt sao lưu đám mây và chuyển dữ liệu giữa thiết bị). Cubixora <strong>không</strong> lưu số tuổi chính xác, <strong>không</strong> lưu ngày sinh và <strong>không</strong> gửi dữ liệu tuổi tới máy chủ của nhà phát triển.</li>
+          <li><strong>Hiển thị Trước Mọi Luồng Đồng ý UMP, Khởi tạo AdMob và Yêu cầu Quảng cáo:</strong> Ở lần mở ứng dụng đầu tiên (hoặc sau khi xóa dữ liệu ứng dụng), trạng thái tuổi khởi đầu là <code>UNKNOWN</code>. Cho đến khi người dùng hoàn tất Màn hình Độ tuổi Trung lập, Cubixora <strong>không</strong> chạy cập nhật/biểu mẫu đồng ý Google UMP, <strong>không</strong> khởi tạo Google Mobile Ads và <strong>không</strong> gửi bất kỳ yêu cầu quảng cáo nào.</li>
+          <li><strong>Thiết kế Trung lập, Không Dẫn dắt:</strong> Màn hình Độ tuổi Trung lập hiển thị ô nhập số tuổi để trống (chấp nhận số nguyên hợp lệ từ <code>1</code> đến <code>120</code>), không chọn sẵn độ tuổi mặc định và không có nội dung gợi ý hay dẫn dắt người dùng chọn nhóm tuổi cụ thể.</li>
+          <li><strong>Chỉ Lưu trữ Tối thiểu Cục bộ:</strong> Ngay khi xác nhận, Cubixora phân loại cục bộ độ tuổi vừa nhập thành một trong ba nhóm tuổi tổng quát đã hoàn tất (<code>AgeTier</code>: <code>CHILD</code> [&lt;13], <code>UNDER_AGE_OF_CONSENT</code> [13–15], hoặc <code>ADULT</code> [16+]) và chỉ lưu khóa không định danh <code>age_gate_tier</code> trong tệp <code>SharedPreferences</code> riêng tư trên thiết bị (<code>cubixora_age_gate_prefs</code>, đã loại trừ khỏi sao lưu đám mây và chuyển dữ liệu giữa thiết bị). Cubixora lập tức hủy giá trị số tuổi vừa nhập, <strong>không</strong> lưu số tuổi chính xác hay ngày sinh và <strong>không</strong> gửi dữ liệu tuổi tới máy chủ của nhà phát triển.</li>
         </ul>
 
-        <h3>9.2 Các Biện pháp Bảo vệ Quảng cáo Theo Nhóm Tuổi</h3>
-        <div class="table-wrap" role="region" aria-label="Các biện pháp bảo vệ quảng cáo theo nhóm tuổi">
+        <h3>9.2 Các Biện pháp Bảo vệ Quảng cáo &amp; UMP Theo 4 Trạng thái Tuổi</h3>
+        <div class="table-wrap" role="region" aria-label="Các biện pháp bảo vệ quảng cáo và UMP theo 4 trạng thái tuổi">
           <table>
             <thead>
               <tr>
-                <th>Nhóm tuổi</th>
-                <th><code>AgeTier</code> cục bộ</th>
-                <th>Khởi tạo quảng cáo</th>
-                <th>Mức nội dung quảng cáo tối đa</th>
-                <th>Bảo vệ Trẻ em / Dưới độ tuổi đồng ý &amp; Cá nhân hóa</th>
+                <th>Trạng thái tuổi (<code>AgeTier</code>)</th>
+                <th>Khởi tạo UMP &amp; AdMob / Yêu cầu quảng cáo</th>
+                <th>AdMob <code>TFCD</code> &amp; <code>TFUA</code></th>
+                <th>Thẻ UMP <code>setTagForUnderAgeOfConsent</code></th>
+                <th>Mức nội dung quảng cáo &amp; Cá nhân hóa</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td>Chưa xác định tuổi</td>
-                <td><code>UNKNOWN</code></td>
-                <td>Bị chặn (Không UMP / Không AdMob / Không quảng cáo)</td>
-                <td><code>G</code> (dự phòng)</td>
-                <td>Nguyên tắc đóng an toàn (fail-closed); mặc định xử lý trẻ em, tắt cá nhân hóa, bật cờ dưới độ tuổi đồng ý UMP.</td>
+                <td><strong><code>UNKNOWN</code></strong><br>(Chưa hoàn tất Age Gate)</td>
+                <td><strong>Bị chặn</strong> (<code>canInitializeAds = false</code>): <strong>không</strong> chạy cập nhật/biểu mẫu UMP, <strong>không</strong> khởi tạo AdMob và <strong>không</strong> gửi yêu cầu quảng cáo cho đến khi hoàn tất Age Gate.</td>
+                <td>Mặc định đóng an toàn (fail-closed):<br><code>TFCD = TRUE</code><br><code>TFUA = UNSPECIFIED</code></td>
+                <td>Mặc định đóng an toàn: <code>true</code><br>(Không gọi luồng consent UMP khi ở trạng thái <code>UNKNOWN</code>)</td>
+                <td><code>G</code> (<code>MAX_AD_CONTENT_RATING_G</code>)<br>Cá nhân hóa: <code>DISABLED</code><br>(Không gửi yêu cầu quảng cáo)</td>
               </tr>
               <tr>
-                <td>Dưới 13 tuổi (1–12)</td>
-                <td><code>CHILD</code></td>
-                <td>Chỉ sau Màn hình tuổi &amp; UMP</td>
-                <td><code>G</code></td>
-                <td>Bật xử lý dành cho trẻ em (<code>TFCD = TRUE</code>), tắt cá nhân hóa quảng cáo nhà phát hành, UMP <code>tagForUnderAgeOfConsent = true</code> (chỉ quảng cáo hạng G, không cá nhân hóa).</td>
+                <td><strong><code>CHILD</code></strong><br>(&lt;13 tuổi / 1–12 tuổi)</td>
+                <td>Chỉ cho phép sau khi hoàn tất Age Gate và UMP xác nhận <code>canRequestAds() == true</code>.</td>
+                <td><code>TFCD = TRUE</code><br><code>TFUA = UNSPECIFIED</code></td>
+                <td><code>setTagForUnderAgeOfConsent(true)</code></td>
+                <td><code>G</code> (<code>MAX_AD_CONTENT_RATING_G</code>)<br>Cá nhân hóa: <code>DISABLED</code><br>(Chỉ quảng cáo hạng G, không cá nhân hóa)</td>
               </tr>
               <tr>
-                <td>Từ 13–15 tuổi</td>
-                <td><code>UNDER_AGE_OF_CONSENT</code></td>
-                <td>Chỉ sau Màn hình tuổi &amp; UMP</td>
-                <td><code>G</code></td>
-                <td>Bật xử lý dưới độ tuổi đồng ý (<code>TFUA = TRUE</code>), tắt cá nhân hóa quảng cáo nhà phát hành, UMP <code>tagForUnderAgeOfConsent = true</code> (chỉ quảng cáo hạng G, không cá nhân hóa).</td>
+                <td><strong><code>UNDER_AGE_OF_CONSENT</code></strong><br>(13–15 tuổi)</td>
+                <td>Chỉ cho phép sau khi hoàn tất Age Gate và UMP xác nhận <code>canRequestAds() == true</code>.</td>
+                <td><code>TFCD = FALSE</code><br><code>TFUA = TRUE</code></td>
+                <td><code>setTagForUnderAgeOfConsent(true)</code></td>
+                <td><code>G</code> (<code>MAX_AD_CONTENT_RATING_G</code>)<br>Cá nhân hóa: <code>DISABLED</code><br>(Chỉ quảng cáo hạng G, không cá nhân hóa)</td>
               </tr>
               <tr>
-                <td>Từ 16 tuổi trở lên</td>
-                <td><code>ADULT</code></td>
-                <td>Chỉ sau Màn hình tuổi &amp; UMP</td>
-                <td><code>G</code></td>
-                <td>Thẻ trẻ em/dưới độ tuổi đặt <code>FALSE</code>; UMP <code>tagForUnderAgeOfConsent = false</code> (áp dụng quy trình đồng ý GDPR / Bang Hoa Kỳ theo khu vực), nhưng quảng cáo vẫn khóa trần ở mức <code>G</code> cho hạng Everyone / 3+.</td>
+                <td><strong><code>ADULT</code></strong><br>(16+ tuổi / 16–120 tuổi)</td>
+                <td>Chỉ cho phép sau khi hoàn tất Age Gate và UMP xác nhận <code>canRequestAds() == true</code>.</td>
+                <td><code>TFCD = FALSE</code><br><code>TFUA = FALSE</code></td>
+                <td><code>setTagForUnderAgeOfConsent(false)</code><br>(Chỉ áp dụng cho nhóm <code>ADULT</code> 16+; áp dụng quy trình consent GDPR / Bang Hoa Kỳ theo khu vực)</td>
+                <td><code>G</code> (<code>MAX_AD_CONTENT_RATING_G</code>)<br>Cá nhân hóa: <code>DEFAULT</code><br>(Phụ thuộc lựa chọn consent UMP; nội dung quảng cáo vẫn khóa trần mức <code>G</code> cho hạng Everyone / 3+)</td>
               </tr>
             </tbody>
           </table>
+        </div>
+        <div class="note-box">
+          <p><strong>Cam kết Tuân thủ Chính:</strong> Cubixora không bao giờ đặt đồng thời <code>TFCD = TRUE</code> và <code>TFUA = TRUE</code>, không đặt <code>setTagForUnderAgeOfConsent(false)</code> làm cấu hình chung cho mọi người dùng, chặn toàn bộ cập nhật consent UMP, khởi tạo AdMob và mọi yêu cầu quảng cáo khi ở trạng thái <code>UNKNOWN</code>, đồng thời áp dụng giới hạn <code>MAX_AD_CONTENT_RATING_G</code> cho mọi trạng thái tuổi.</p>
         </div>
 
         <h3>9.3 Không Thu thập Trực tiếp Thông tin Cá nhân của Trẻ em</h3>

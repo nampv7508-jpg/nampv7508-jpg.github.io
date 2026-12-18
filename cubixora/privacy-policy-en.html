@@ -247,8 +247,8 @@
     table {
       width: 100%;
       border-collapse: collapse;
-      min-width: 560px;
-      font-size: 0.9rem;
+      min-width: 680px;
+      font-size: 0.875rem;
     }
 
     th, td {
@@ -361,7 +361,7 @@
         <div class="meta-item"><strong>Target Audience:</strong> All Ages (Everyone / 3+, Mixed Audience)</div>
         <div class="meta-item"><strong>Contact Email:</strong> <a href="mailto:nampv7508@gmail.com">nampv7508@gmail.com</a></div>
         <div class="meta-item"><strong>Effective Date:</strong> December 17, 2026</div>
-        <div class="meta-item"><strong>Last Updated:</strong> December 17, 2026</div>
+        <div class="meta-item"><strong>Last Updated:</strong> December 18, 2026</div>
       </div>
 
       <section id="introduction">
@@ -424,9 +424,15 @@
 
         <h3>5.1 How Cubixora Handles Advertising Formats</h3>
         <ul>
-          <li><strong>Strict Maximum Ad Content Rating (<code>G</code> for All Users):</strong> Because Cubixora is an All Ages (<code>Everyone / 3+</code>) app, Cubixora configures Google Mobile Ads with a maximum ad content rating of <strong><code>G</code></strong> across <strong>all</strong> age groups (including users aged 16 and over).</li>
-          <li><strong>No Advertising Before Age Screening:</strong> While a user's age group is undetermined (<code>UNKNOWN</code>), Cubixora does <strong>not</strong> initialize Google UMP or Google Mobile Ads and blocks Banner, Interstitial, and Rewarded ad requests.</li>
-          <li><strong>Child &amp; Under-Age-of-Consent Protections:</strong> For users classified as children (under 13) or under the age of digital consent (ages 13–15), Cubixora applies child-directed or under-age-of-consent signals, disables publisher ad personalization, sets Google UMP <code>setTagForUnderAgeOfConsent(true)</code>, and restricts ad requests to G-rated, non-personalized advertising.</li>
+          <li><strong>Strict Maximum Ad Content Rating (<code>G</code> for All Users):</strong> Because Cubixora is an All Ages (<code>Everyone / 3+</code>, Mixed Audience) app, Cubixora configures Google Mobile Ads with <code>RequestConfiguration.MAX_AD_CONTENT_RATING_G</code> across <strong>all</strong> age states (<code>UNKNOWN</code>, <code>CHILD</code>, <code>UNDER_AGE_OF_CONSENT</code>, and <code>ADULT</code> aged 16+).</li>
+          <li><strong>No UMP, AdMob Initialization, or Ad Requests While <code>UNKNOWN</code>:</strong> Before the user completes the Neutral Age Screen (Age Gate), the local age state is <code>UNKNOWN</code> (<code>canInitializeAds = false</code>). While <code>UNKNOWN</code>, Cubixora does <strong>not</strong> initiate Google UMP consent requests or forms, does <strong>not</strong> initialize Google Mobile Ads (<code>MobileAds.initialize</code>), and does <strong>not</strong> send any Banner, Interstitial, or Rewarded ad requests.</li>
+          <li><strong>Age-Tiered Child &amp; Under-Age-of-Consent Protections:</strong> After the Age Gate is completed, Cubixora applies the exact ad-treatment tags for each age tier without ever setting <code>TFCD = TRUE</code> and <code>TFUA = TRUE</code> simultaneously:
+            <ul>
+              <li><code>CHILD</code> (under 13 / ages 1–12): <code>TFCD = TRUE</code>, <code>TFUA = UNSPECIFIED</code>, publisher ad personalization <code>DISABLED</code>, Google UMP <code>setTagForUnderAgeOfConsent(true)</code>, and <code>MaxAdContentRating = G</code>.</li>
+              <li><code>UNDER_AGE_OF_CONSENT</code> (ages 13–15): <code>TFCD = FALSE</code>, <code>TFUA = TRUE</code>, publisher ad personalization <code>DISABLED</code>, Google UMP <code>setTagForUnderAgeOfConsent(true)</code>, and <code>MaxAdContentRating = G</code>.</li>
+              <li><code>ADULT</code> (ages 16+): <code>TFCD = FALSE</code>, <code>TFUA = FALSE</code>, publisher ad personalization <code>DEFAULT</code> (governed by regional UMP consent choices), Google UMP <code>setTagForUnderAgeOfConsent(false)</code>, and <code>MaxAdContentRating = G</code>.</li>
+            </ul>
+          </li>
           <li><strong>Voluntary Rewarded Ads:</strong> Watching a Rewarded Ad is always optional and requires explicit user opt-in. Core manual cube entry and step-by-step 3D solving remain usable without watching Rewarded Ads.</li>
         </ul>
 
@@ -454,7 +460,8 @@
         <h2>6. Consent Management, GDPR, and US State Privacy</h2>
 
         <h3>6.1 Neutral Age Screen and Consent Before Advertising Initialization</h3>
-        <p>On first launch, Cubixora presents its <strong>Neutral Age Screen</strong> strictly before initializing Google UMP or Google Mobile Ads. Only after the Neutral Age Screen is completed does Cubixora apply the corresponding age-group <code>RequestConfiguration</code> to Google Mobile Ads and run the <strong>Google User Messaging Platform (UMP) SDK</strong> with the matching <code>tagForUnderAgeOfConsent</code> setting. MobileAds initialization and all ad requests remain gated behind both Neutral Age Screen completion and UMP's <code>canRequestAds()</code> status.</p>
+        <p>On first launch (or whenever the local age state is <code>UNKNOWN</code>), Cubixora displays its <strong>Neutral Age Screen (Age Gate)</strong> strictly before starting any Google UMP consent flow or initializing Google Mobile Ads. While the age state remains <code>UNKNOWN</code>, Cubixora does <strong>not</strong> run UMP consent updates/forms, does <strong>not</strong> call <code>MobileAds.initialize()</code>, and does <strong>not</strong> send any ad requests.</p>
+        <p>Cubixora does <strong>not</strong> configure <code>setTagForUnderAgeOfConsent(false)</code> as a global setting for all users. Only after the Age Gate is completed does Cubixora apply the corresponding age-tier <code>RequestConfiguration</code> to Google Mobile Ads and call the <strong>Google User Messaging Platform (UMP) SDK</strong> with the age-specific <code>setTagForUnderAgeOfConsent(...)</code> value (<code>true</code> for <code>CHILD</code> &lt;13 and <code>UNDER_AGE_OF_CONSENT</code> 13–15; <code>false</code> strictly for <code>ADULT</code> 16+). <code>MobileAds.initialize()</code> and all Banner, Interstitial, and Rewarded ad requests remain gated behind both Age Gate completion (<code>canInitializeAds == true</code>) and UMP's <code>canRequestAds() == true</code> status.</p>
 
         <h3>6.2 European Economic Area (EEA), United Kingdom (UK), and Switzerland (GDPR)</h3>
         <p>For eligible users aged 16 and over located in the <strong>EEA, the UK, or Switzerland</strong>, Cubixora uses Google UMP to present a GDPR-compliant consent message (as configured in Google AdMob Privacy &amp; Messaging) so users can choose whether to consent to personalized advertising, manage vendor and purpose preferences, or decline consent before ads are requested. For users under 16 in these regions, Cubixora sets UMP <code>setTagForUnderAgeOfConsent(true)</code> and requests only non-personalized, G-rated ads.</p>
@@ -491,58 +498,61 @@
 
       <section id="children">
         <h2>9. Children's Privacy &amp; Information for Parents</h2>
-        <p>Cubixora is designed as an <strong>All Ages (Everyone / 3+)</strong> mixed-audience puzzle application that may be used by children, teenagers, and adults. We design Cubixora to align with the <strong>Google Play Families Policy</strong>, the US <strong>Children's Online Privacy Protection Act (COPPA)</strong>, and European children's digital consent protections (<strong>GDPR-K</strong>).</p>
+        <p>Cubixora is an <strong>All Ages / Everyone (3+) / Mixed Audience</strong> puzzle application designed for general audiences, including children, teenagers, and adults. We configure Cubixora to align with the <strong>Google Play Families Policy</strong>, the US <strong>Children's Online Privacy Protection Act (COPPA)</strong>, and European children's digital consent protections (<strong>GDPR-K</strong>).</p>
 
-        <h3>9.1 Neutral Age Screen</h3>
+        <h3>9.1 Neutral Age Screen (Age Gate)</h3>
         <ul>
-          <li><strong>Displayed Before Any Ad or Consent SDK:</strong> On first launch (or after clearing app data), Cubixora displays a neutral age screen strictly <strong>before</strong> initializing Google UMP or Google Mobile Ads and before making any ad request.</li>
-          <li><strong>Neutral, Non-Leading Design:</strong> The age screen has no pre-selected age or default value and does not encourage users to select any particular age group.</li>
-          <li><strong>Minimal Local Storage Only:</strong> Cubixora converts the entered age immediately into a coarse local group (<code>AgeTier</code>: <code>child</code>, <code>under_age_of_consent</code>, or <code>adult</code>) stored only on the device in private <code>SharedPreferences</code> (excluded from cloud backup and device transfer). Cubixora does <strong>not</strong> store exact age, does <strong>not</strong> store date of birth, and does <strong>not</strong> transmit age input to developer servers.</li>
+          <li><strong>Shown Before Any UMP Consent Flow, AdMob Initialization, or Ad Requests:</strong> On first launch (or after clearing app data), the user's age state starts as <code>UNKNOWN</code>. Until the Neutral Age Screen is completed, Cubixora does <strong>not</strong> run Google UMP consent requests or forms, does <strong>not</strong> initialize Google Mobile Ads, and does <strong>not</strong> send any ad requests.</li>
+          <li><strong>Neutral, Non-Leading Design:</strong> The Neutral Age Screen presents a blank numeric age input field (accepting valid integer ages from <code>1</code> to <code>120</code>) with no pre-selected age or default value and no leading text encouraging users to choose any specific age.</li>
+          <li><strong>Minimal Local Storage Only:</strong> Immediately upon confirmation, Cubixora classifies the entered age locally into one of three completed coarse tiers (<code>AgeTier</code>: <code>CHILD</code> [&lt;13], <code>UNDER_AGE_OF_CONSENT</code> [13–15], or <code>ADULT</code> [16+]) and stores only the non-identifying <code>age_gate_tier</code> key in private device <code>SharedPreferences</code> (<code>cubixora_age_gate_prefs</code>, excluded from cloud backup and device-to-device transfer). Cubixora immediately discards the numeric input, does <strong>not</strong> store exact age or date of birth, and does <strong>not</strong> transmit age input to developer servers.</li>
         </ul>
 
-        <h3>9.2 Age-Based Advertising Protections</h3>
-        <div class="table-wrap" role="region" aria-label="Age-based advertising protections">
+        <h3>9.2 Age-Based Advertising &amp; UMP Protections (4 Age States)</h3>
+        <div class="table-wrap" role="region" aria-label="Age-based advertising and UMP protections across all four age states">
           <table>
             <thead>
               <tr>
-                <th>Age Group</th>
-                <th>Local <code>AgeTier</code></th>
-                <th>Ad Initialization</th>
-                <th>Max Ad Content Rating</th>
-                <th>Child / Under-Age &amp; Personalization Protections</th>
+                <th>Age State (<code>AgeTier</code>)</th>
+                <th>UMP &amp; AdMob Initialization / Ad Requests</th>
+                <th>AdMob <code>TFCD</code> &amp; <code>TFUA</code></th>
+                <th>UMP <code>setTagForUnderAgeOfConsent</code></th>
+                <th>Max Ad Content Rating &amp; Personalization</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td>Not yet completed</td>
-                <td><code>UNKNOWN</code></td>
-                <td>Blocked (No UMP / No AdMob / No Ads)</td>
-                <td><code>G</code> (fallback)</td>
-                <td>Fail-closed; defaults to child-directed treatment, personalization disabled, UMP under-age tag enabled.</td>
+                <td><strong><code>UNKNOWN</code></strong><br>(Age Gate not yet completed)</td>
+                <td><strong>Blocked</strong> (<code>canInitializeAds = false</code>): does <strong>not</strong> run UMP consent updates/forms, does <strong>not</strong> initialize AdMob, and sends <strong>no</strong> ad requests until Age Gate is completed.</td>
+                <td>Fail-closed default:<br><code>TFCD = TRUE</code><br><code>TFUA = UNSPECIFIED</code></td>
+                <td>Fail-closed default: <code>true</code><br>(UMP consent flow is not called while <code>UNKNOWN</code>)</td>
+                <td><code>G</code> (<code>MAX_AD_CONTENT_RATING_G</code>)<br>Personalization: <code>DISABLED</code><br>(No ads requested)</td>
               </tr>
               <tr>
-                <td>Under 13 (1–12)</td>
-                <td><code>CHILD</code></td>
-                <td>Allowed after Age Screen &amp; UMP</td>
-                <td><code>G</code></td>
-                <td>Child-directed treatment enabled (<code>TFCD = TRUE</code>), publisher ad personalization disabled, UMP <code>tagForUnderAgeOfConsent = true</code> (non-personalized, G-rated ads only).</td>
+                <td><strong><code>CHILD</code></strong><br>(&lt;13 / ages 1–12)</td>
+                <td>Allowed only after Age Gate completion and UMP <code>canRequestAds() == true</code>.</td>
+                <td><code>TFCD = TRUE</code><br><code>TFUA = UNSPECIFIED</code></td>
+                <td><code>setTagForUnderAgeOfConsent(true)</code></td>
+                <td><code>G</code> (<code>MAX_AD_CONTENT_RATING_G</code>)<br>Personalization: <code>DISABLED</code><br>(Non-personalized, G-rated ads only)</td>
               </tr>
               <tr>
-                <td>Ages 13–15</td>
-                <td><code>UNDER_AGE_OF_CONSENT</code></td>
-                <td>Allowed after Age Screen &amp; UMP</td>
-                <td><code>G</code></td>
-                <td>Under-age-of-consent treatment enabled (<code>TFUA = TRUE</code>), publisher ad personalization disabled, UMP <code>tagForUnderAgeOfConsent = true</code> (non-personalized, G-rated ads only).</td>
+                <td><strong><code>UNDER_AGE_OF_CONSENT</code></strong><br>(ages 13–15)</td>
+                <td>Allowed only after Age Gate completion and UMP <code>canRequestAds() == true</code>.</td>
+                <td><code>TFCD = FALSE</code><br><code>TFUA = TRUE</code></td>
+                <td><code>setTagForUnderAgeOfConsent(true)</code></td>
+                <td><code>G</code> (<code>MAX_AD_CONTENT_RATING_G</code>)<br>Personalization: <code>DISABLED</code><br>(Non-personalized, G-rated ads only)</td>
               </tr>
               <tr>
-                <td>Ages 16 and over</td>
-                <td><code>ADULT</code></td>
-                <td>Allowed after Age Screen &amp; UMP</td>
-                <td><code>G</code></td>
-                <td>Child/under-age tags set to <code>FALSE</code>; UMP <code>tagForUnderAgeOfConsent = false</code> (regional GDPR / US State consent applies), while ads remain capped at <code>G</code> for the Everyone / 3+ rating.</td>
+                <td><strong><code>ADULT</code></strong><br>(ages 16+ / 16–120)</td>
+                <td>Allowed only after Age Gate completion and UMP <code>canRequestAds() == true</code>.</td>
+                <td><code>TFCD = FALSE</code><br><code>TFUA = FALSE</code></td>
+                <td><code>setTagForUnderAgeOfConsent(false)</code><br>(Applies <strong>only</strong> to <code>ADULT</code> 16+; regional GDPR / US State consent applies)</td>
+                <td><code>G</code> (<code>MAX_AD_CONTENT_RATING_G</code>)<br>Personalization: <code>DEFAULT</code><br>(Subject to UMP consent; content remains capped at <code>G</code> for Everyone / 3+)</td>
               </tr>
             </tbody>
           </table>
+        </div>
+        <div class="note-box">
+          <p><strong>Key Compliance Guarantees:</strong> Cubixora never sets <code>TFCD = TRUE</code> and <code>TFUA = TRUE</code> simultaneously, never applies <code>setTagForUnderAgeOfConsent(false)</code> as a general setting for all users, blocks all UMP consent updates, AdMob initialization, and ad requests while in the <code>UNKNOWN</code> state, and enforces <code>MAX_AD_CONTENT_RATING_G</code> across every age state.</p>
         </div>
 
         <h3>9.3 No Direct Collection of Children's Personal Information</h3>
